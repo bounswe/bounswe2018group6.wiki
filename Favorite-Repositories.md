@@ -1,0 +1,5 @@
+# Tensorflow 
+**Tensorflow is a great framework and open source software library to do numerical computations easily, especially in Deep Learning.**
+* Tensorflow has a clear Readme that enables us to use framework easily. Also, it serves their library that is compatible with both GPU and CPU. 
+* It has the large number of labels in label section which may cause to follow hard. But, labels are divided so clearly so that some understanding their usage use the issues section. 
+* Also, there are scores of people contributing this open source library, which makes Tensorflow to be big platform.
