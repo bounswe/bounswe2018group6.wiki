@@ -1,2 +1,2 @@
 I am a computer engineering student in Boğaziçi University. 
-Proud to being from Kayseri.
+Proud of being from Kayseri.
