@@ -9,3 +9,8 @@ https://github.com/tensorflow/tensorflow
 **We liked this repository because it organizes the share of jobs well.**
 
 https://github.com/meltmedia/gitflow
+
+# No Code
+**We ❤️this repository because it is a great example of how _not_ to create a one. It's also a great example of how _not_ to use the issue section.** 
+
+https://github.com/kelseyhightower/nocode
