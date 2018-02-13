@@ -35,13 +35,13 @@
  * We determined exact communication platform that will be used regularly. Those are **Slack** and **GitHub** 's own project system. To do this, [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) opened a group project page. 
 
  * We determined the exact meeting date but it can be tentative if any serious thing happen. 
-      - Date & Time: Each Monday, at 14:00.
+      - Date & Time: Each Monday, at 12:00.
       - Location: Boğaziçi University, North Campus, Computer Engineering Building, Student Lounge
       - There will also be a Skype Slot on Thursday evenings.(Tentatively at 21:00)
  * We discussed about Homework 2. To do this, before, all attendees re-read the project description, lecture notes and communication plan. We finished the first part of the Homework 2; that is to say, part A. That is communication plan:
       - Everyone attends the meetings. (If there is nothing very serious.)
       - Meetings are on the Student Lounge.
-      - Meeting date & time are every Monday, at 14:00.
+      - Meeting date & time are every Monday, at 12:00.
       - In meetings, we talk about what we did last week, what we will do this week until next lecture, and also what we do about project and lectures in the long term. 
 
  * We all re-read the lecture notes about requirements for part B in Homework 2. 
