@@ -1,6 +1,6 @@
 # **Mert Aközcan**
 
-Hello everyone, welcome to my Wiki page!
+Hello there, welcome to my Wiki page!
 
 ## **Contact**
 
