@@ -13,5 +13,5 @@
 [Meeting 1 Report](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
 
 # Research
-[Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories) 
-[Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
+* [Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories)
+* [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
