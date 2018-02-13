@@ -14,3 +14,4 @@
 
 # Research
 [Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories)
+[Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
