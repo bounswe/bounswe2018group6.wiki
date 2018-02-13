@@ -14,3 +14,10 @@ https://github.com/meltmedia/gitflow
 **We ❤️this repository because it is a great example of how _not_ to create a one. It's also a great example of how _not_ to use the issue section.** 
 
 https://github.com/kelseyhightower/nocode
+
+# Delayed::Job
+**Delayed Job is a Ruby library used for managing background jobs asynchronously. It is generally significant for web applications that works according to fire-and-forget principle.**
+* Delayed::Job has a really detailed README page which makes it easier for developers to configure library for their requirements.
+* Library details for both development and production environments are cleary explained with lots of code/implementation examples.
+
+https://github.com/collectiveidea/delayed_job
