@@ -22,5 +22,6 @@ https://github.com/kelseyhightower/nocode
 
 https://github.com/collectiveidea/delayed_job
 
-# Archey ([Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık))
+# Archey 
+ ([Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık))
  * I have found this repository; https://github.com/djmelik/archey. It is a python program that shows system informations in a visually good way. 
