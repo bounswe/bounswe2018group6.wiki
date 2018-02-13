@@ -14,6 +14,9 @@
 * [Meeting #2: 13.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%232:-13.02.2018)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%233-Report)
 
+# Resource
+* [Communication Plan](https://github.com/bounswe/bounswe2018group6/wiki/Communication-Plan)
+
 # Research
 * [Git Research](https://github.com/bounswe/bounswe2018group6/wiki/Git-Research)
 * [Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories)
