@@ -21,3 +21,6 @@ https://github.com/kelseyhightower/nocode
 * Library details for both development and production environments are cleary explained with lots of code/implementation examples.
 
 https://github.com/collectiveidea/delayed_job
+
+# Archey ([Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık))
+ * I have found this repository; https://github.com/djmelik/archey. It is a python program that shows system informations in a visually good way. 
