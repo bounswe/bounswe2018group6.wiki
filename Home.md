@@ -1,6 +1,7 @@
 **Welcome to the Bounswe 2018 Group6 project wiki!**
 # Meeting Notes
 * [Meeting 1 Report](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
+* [Meeting 2 Report](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%232:-13.02.2018)
 
 # Group Members
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
