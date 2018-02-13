@@ -49,6 +49,7 @@
 # Desicions Taken
  
  * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) will document the Meeting #2 until 13th of February until 23:59.
+ * Agenda will be determined before the meetings.
  * Personal work deadlines will be more strict.
  * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) will create a new page as **Communication Plan** until 16th of February, until 23:59.
  * We will create a plan about requirements and share the parts between all participants in the group. (We love solidarity!)
