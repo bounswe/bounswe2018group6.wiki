@@ -32,6 +32,5 @@ https://github.com/torvalds/linux
 Revolutionary open source kernel powering various devices around the world and all the top-500 supercomputers. This project has more than 700 thousand commits from infinitely many contributors.
 
 # Useful Java Links
- [Erkam Agrali](https://github.com/erkamagr)
  * [Link](https://github.com/Vedenin/useful-java-links)
  * An awesome collection for Java developers, unless you're a God and you don't need any help from puny mortals.
