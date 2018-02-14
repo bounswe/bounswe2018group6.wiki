@@ -16,8 +16,9 @@
 
 # Resource
 * [Communication Plan](https://github.com/bounswe/bounswe2018group6/wiki/Communication-Plan)
+* [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
+* [Requirements Analysis](https://github.com/bounswe/bounswe2018group6/wiki/Requirements-Analysis)
 
 # Research
 * [Git Research](https://github.com/bounswe/bounswe2018group6/wiki/Git-Research)
 * [Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories)
-* [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
