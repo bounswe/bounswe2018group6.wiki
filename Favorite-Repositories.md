@@ -10,7 +10,7 @@ https://github.com/tensorflow/tensorflow
 
 https://github.com/meltmedia/gitflow
 
-# No Code
+# No Code (Group Favourite)
 **We ❤️ this repository because it is a great example of how _not_ to create a one. It's also a great example of how _not_ to use the issue section.** 
 
 https://github.com/kelseyhightower/nocode
@@ -30,3 +30,8 @@ https://github.com/collectiveidea/delayed_job
 https://github.com/torvalds/linux
 
 Revolutionary open source kernel powering various devices around the world and all the top-500 supercomputers. This project has more than 700 thousand commits from infinitely many contributors.
+
+# Useful Java Links
+ [Erkam Agrali](https://github.com/erkamagr)
+ * [Link](https://github.com/Vedenin/useful-java-links)
+ * An awesome collection for Java developers, unless you're a God and you don't need any help from puny mortals.
