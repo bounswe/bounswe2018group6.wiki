@@ -7,7 +7,7 @@ To see my CV or get some detailed information, please [send me an e-mail.](mailt
 
 ## Contact
 * [github](https://github.com/cerob)
-* [email](mailto:abdurrahman.d@icloud.com)
+* email: abdurrahman.d [at] icloud [dot] com
 
 ---
 #### Donations are Welcomed^^
