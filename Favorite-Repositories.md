@@ -42,4 +42,6 @@ Revolutionary open source kernel powering various devices around the world and a
  
  * It offers WebGL and Canvas rendering across desktop and mobile web browsers. 
  
- * Games can be compiled to iOS, Android and native apps via 3rd party tools.
+ * Games can be compiled to iOS, Android and native apps via 3rd party tools. 
+
+ * Also, thousands of developers worldwide use Phaser.
