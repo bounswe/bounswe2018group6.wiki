@@ -24,7 +24,7 @@ https://github.com/collectiveidea/delayed_job
 
 # Archey 
 
- * We have found this repository; https://github.com/djmelik/archey. It is a python program that shows system informations in a visually good way. Unfortunately, it is just for macOS. 
+ * We have found this repository; https://github.com/djmelik/archey. It is a python program that shows system informations in a visually good way. It is for Linux based computers. 
 
 # Linux
 https://github.com/torvalds/linux
