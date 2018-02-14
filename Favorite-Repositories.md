@@ -44,4 +44,4 @@ Revolutionary open source kernel powering various devices around the world and a
  
  * Games can be compiled to iOS, Android and native apps via 3rd party tools. 
 
- * Also, thousands of developers worldwide use Phaser.
+ * Also, thousands of developers use Phaser.
