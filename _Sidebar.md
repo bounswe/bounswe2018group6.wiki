@@ -1,7 +1,7 @@
 # Group Members
+* [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-A%C4%9Fral%C4%B1)(*Communicator*)
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
 * [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/%C3%96mer-K%C4%B1rb%C4%B1y%C4%B1k)
-* [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-A%C4%9Fral%C4%B1)
 * [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Ak%C3%B6zcan)
 * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-I%C5%9F%C4%B1k)
