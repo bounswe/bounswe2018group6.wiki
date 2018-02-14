@@ -23,17 +23,26 @@
   * 1.1.1.4.2 Users should be able to subscribe events.
   * 1.1.1.4.3 Users should be able to share events.
   * 1.1.1.4.4 Users should be able to comment on events and other users' profile.
+  * 1.1.1.4.5 Users should be able to mark their attendance status to the events.
 
-* #### 1.1.1.5 Tagging
-  * 1.1.1.5.1 Users should be able to tag their items such as creating a tag or using an existing one.
+* ### 1.1.1.5 Messaging
+  * 1.1.1.5.1 Users should be able to send private messages to other users.
 
-* #### 1.1.1.6 Search
-  * 1.1.1.6.1 Users should be able to search users and events semantically.
-    * location-based filtering.
-    * tags filtering.
+* #### 1.1.1.6 Tagging
+  * 1.1.1.6.1 Users should be able to tag their items such as creating a tag or using an existing one.
+
+* #### 1.1.1.7 Search
+  * 1.1.1.7.1 Users should be able to search users and events semantically.
+    * 1.1.1.7.1.1 location-based filtering.
+    * 1.1.1.7.1.2 tags filtering.
+
+### 1.1.2 Guest User Requirements
+* 1.1.2.1 Guest users shall be able to only view events and actions done by members.
+* 1.1.2.2 Guest users shall not be able to take any other action.
 
 
-
-### 1.1.1 Guest User Requirements
+## 1.2. System Requirements
+* 1.2.1 User Interface
+  * 1.2.1.1 The system should make use of functionalities defined in Section 1.1 by means of icons.
 
 # **2. Non-Functional Requirements**
