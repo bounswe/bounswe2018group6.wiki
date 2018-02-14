@@ -45,4 +45,14 @@
 * 1.2.1 User Interface
   * 1.2.1.1 The system should make use of functionalities defined in Section 1.1 by means of icons.
 
+* 1.2.2 Content
+  * 1.2.2.1 Users shall be able to have freedom to create, edit, and delete an item.
+  * 1.2.2.2 Users shall be able to edit their events.
+
+* 1.2.3 Recommendations
+  * 1.2.3.1 Users shall be able to get recommendations for events based on their event histories.
+
+* 1.2.4.1 Annotations
+  * 1.2.4.1 
+
 # **2. Non-Functional Requirements**
