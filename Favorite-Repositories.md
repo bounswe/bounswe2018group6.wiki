@@ -11,7 +11,7 @@ https://github.com/tensorflow/tensorflow
 https://github.com/meltmedia/gitflow
 
 # No Code
-**We ❤️this repository because it is a great example of how _not_ to create a one. It's also a great example of how _not_ to use the issue section.** 
+**We ❤️ this repository because it is a great example of how _not_ to create a one. It's also a great example of how _not_ to use the issue section.** 
 
 https://github.com/kelseyhightower/nocode
 
@@ -25,3 +25,8 @@ https://github.com/collectiveidea/delayed_job
 # Archey 
  ([Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık))
  * I have found this repository; https://github.com/djmelik/archey. It is a python program that shows system informations in a visually good way. I tried it on my computer. 
+
+# Linux
+https://github.com/torvalds/linux
+
+Revolutionary open source kernel powering various devices around the world and all the top-500 supercomputers. This project has more than 700 thousand commits from infinitely many contributors.
