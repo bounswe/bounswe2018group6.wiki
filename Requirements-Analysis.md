@@ -1,5 +1,27 @@
 # Glossary
-* TBF
+
+**Community:** A number of people who share some goals, yet they have individual interests, talents, characteristics.
+
+**System:** The whole of web and android platform on which the community interacts.
+
+**Guest:** A person who is not a member of the community but a visitor.
+
+**User:** A person who has an account on the community.
+
+**Event:** A page that has a certain place and a specific time interval fields.
+
+**Username:** A unique sequence of characters used to identify a user and allow access to the system.
+
+**Password:** A secret sequence of characters used by users to prove their right to enter the system.
+
+**Profile:** A number of specific information about a user.
+
+**Tag:** A descriptive word or phrase applied to an item.
+
+**Item:** An article, an image or basically anything a user shares on the platform.
+
+**Annotation:** Explanatory content attached to an item.
+
 # 1. Functional Requirements
 ## 1.1. User Requirements
 ### 1.1.1 Member User Requirements
@@ -53,6 +75,6 @@
   * 1.2.3.1 Users shall be able to get recommendations for events based on their event histories.
 
 * 1.2.4.1 Annotations
-  * 1.2.4.1 
+  * 1.2.4.1 Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references and links.
 
 # **2. Non-Functional Requirements**
