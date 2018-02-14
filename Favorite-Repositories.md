@@ -34,3 +34,10 @@ Revolutionary open source kernel powering various devices around the world and a
 # Useful Java Links
  * [Link](https://github.com/Vedenin/useful-java-links)
  * An awesome collection for Java developers, unless you're a God and you don't need any help from puny mortals.
+
+# Phaser
+ * [Link] (https://github.com/photonstorm/phaser)
+ 
+ *Phaser is a fast, free, and fun open source HTML5 game framework.
+ *It offers WebGL and Canvas rendering across desktop and mobile web browsers. 
+ *Games can be compiled to iOS, Android and native apps via 3rd party tools.
