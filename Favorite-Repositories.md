@@ -3,7 +3,10 @@
 * Tensorflow has a clear Readme that enables us to use framework easily. Also, it serves their library that is compatible with both GPU and CPU. 
 * It has the large number of labels in label section which may cause to follow hard. But, labels are divided so clearly so that some understanding their usage use the issues section. 
 * Also, there are scores of people contributing this open source library, which makes Tensorflow to be big platform.
+
 https://github.com/tensorflow/tensorflow
+
+picked by: [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
 
 # Gitflow
 **We liked this repository because it organizes the share of jobs well.**
