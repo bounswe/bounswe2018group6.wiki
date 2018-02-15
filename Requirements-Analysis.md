@@ -69,7 +69,7 @@
   * 1.2.1.1 The system should make use of functionalities defined in Section 1.1 by means of icons.
 
 * ### 1.2.2 Content
-  * 1.2.2.1 Users shall be able to have freedom to create, edit, and delete an item.
+  * 1.2.2.1 Users shall have freedom to create, edit, and delete an item.
   * 1.2.2.2 Users shall be able to edit their events.
 
 * ### 1.2.3 Recommendations
