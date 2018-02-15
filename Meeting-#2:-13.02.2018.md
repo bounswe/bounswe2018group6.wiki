@@ -55,8 +55,8 @@
  * We will create a plan about requirements and share the parts between all participants in the group. (We love solidarity!)
  * A meeting will be arranged with our project assistant who is Meriç Turan.
  * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
+ * [Skype Meeting](https://github.com/bounswe/bounswe2018group6/wiki/Skype-Meeting-%231:-14.02.2018) will be done on 14th of February, 21:00.
 
   
  
-
 
