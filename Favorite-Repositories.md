@@ -1,36 +1,24 @@
-# Tensorflow 
+# [Tensorflow](https://github.com/tensorflow/tensorflow) 
 **Tensorflow is a great framework and open source software library to do numerical computations easily, especially in Deep Learning.**
 * Tensorflow has a clear Readme that enables us to use framework easily. Also, it serves their library that is compatible with both GPU and CPU. 
 * It has the large number of labels in label section which may cause to follow hard. But, labels are divided so clearly so that some understanding their usage use the issues section. 
 * Also, there are scores of people contributing this open source library, which makes Tensorflow to be big platform.
 
-https://github.com/tensorflow/tensorflow
-
 picked by: [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
 
-# Gitflow
-**We liked this repository because it organizes the share of jobs well.**
+# [Gitflow](https://github.com/meltmedia/gitflow)
+**We liked this repository because it organizes the share of jobs well.** 
 
-https://github.com/meltmedia/gitflow
-
-# No Code (Group Favourite)
-**We ❤️ this repository because it is a great example of how _not_ to create a one. It's also a great example of how _not_ to use the issue section.** 
-
-https://github.com/kelseyhightower/nocode
-
-# Delayed::Job
+# [Delayed::Job](https://github.com/collectiveidea/delayed_job)
 **Delayed Job is a Ruby library used for managing background jobs asynchronously. It is generally significant for web applications that works according to fire-and-forget principle.**
 * Delayed::Job has a really detailed README page which makes it easier for developers to configure library for their requirements.
 * Library details for both development and production environments are cleary explained with lots of code/implementation examples.
 
-https://github.com/collectiveidea/delayed_job
+# [Archey](https://github.com/djmelik/archey)
 
-# Archey 
+ * We have found this repository, [link](https://github.com/djmelik/archey). It is a python program that shows system informations in a visually good way. It is for Linux based computers. 
 
- * We have found this repository; https://github.com/djmelik/archey. It is a python program that shows system informations in a visually good way. It is for Linux based computers. 
-
-# Linux
-https://github.com/torvalds/linux
+# [Linux](https://github.com/torvalds/linux)
 
 Revolutionary open source kernel powering various devices around the world and all the top-500 supercomputers. This project has more than 700 thousand commits from infinitely many contributors.
 
@@ -44,8 +32,7 @@ Revolutionary open source kernel powering various devices around the world and a
     you need to complete, and still most likely find what you're looking for.
  * Simple but definitely star-worthy.
 
-# Phaser
- * https://github.com/photonstorm/phaser
+# [Phaser](https://github.com/photonstorm/phaser)
  
  * Phaser is a fast, free, and fun open source HTML5 game framework.
  
@@ -54,3 +41,6 @@ Revolutionary open source kernel powering various devices around the world and a
  * Games can be compiled to iOS, Android and native apps via 3rd party tools. 
 
  * Also, thousands of developers use Phaser.
+
+# [No Code](https://github.com/kelseyhightower/nocode) (Group Favourite)
+**We ❤️ this repository because it is a great example of how _not_ to create a one. It's also a great example of how _not_ to use the issue section.**
