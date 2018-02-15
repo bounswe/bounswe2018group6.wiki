@@ -48,7 +48,7 @@
   * 1.1.1.4.4 Users shall be able to comment on events and other users' profile.
   * 1.1.1.4.5 Users shall be able to mark their attendance status to the events.
 
-* ### 1.1.1.5 Messaging
+* #### 1.1.1.5 Messaging
   * 1.1.1.5.1 Users shall be able to send private messages to other users.
 
 * #### 1.1.1.6 Tagging
