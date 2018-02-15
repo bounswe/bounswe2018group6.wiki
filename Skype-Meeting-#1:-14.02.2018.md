@@ -29,7 +29,7 @@
  
  * We discussed about Homework 2, part B. To do this, before, all attendees re-read the project description and lecture notes about [Lifecycles and Requirements](https://piazza-resources.s3.amazonaws.com/jd5vcsniag3zz/jdjzx6qipxlx2/LifecycleIntro_Requirements.pdf?AWSAccessKeyId=AKIAIEDNRLJ4AZKBW6HA&Expires=1518736755&Signature=c6Ram0Cpmv9U2suAQnSefKx6mXE%3D). We finished the second part of the Homework 2; that is to say, part B.
  * While doing part B:
-    + Firstly, we talked about in general; that is to say, what is required, what functional requirements are, what non-functional requirements are, what users may want, how the system can be. Then, we were separated into two groups for functional requirements analysis and non-functional requirements analysis.
+    + Firstly, we talked in general; that is to say, what is required, what functional requirements are, what non-functional requirements are, what users may want, how the system can be. Then, we were separated into two groups for functional requirements analysis and non-functional requirements analysis.
     + Funtional Requirements Analysis Group:
         - [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
         - [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
