@@ -32,8 +32,14 @@ https://github.com/torvalds/linux
 Revolutionary open source kernel powering various devices around the world and all the top-500 supercomputers. This project has more than 700 thousand commits from infinitely many contributors.
 
 # Useful Java Links
+  **An awesome collection for Java developers, unless you're a God and you don't need any help from puny mortals.**
  * [Link](https://github.com/Vedenin/useful-java-links)
- * An awesome collection for Java developers, unless you're a God and you don't need any help from puny mortals.
+ * Favourite of [Erkam Agrali](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-A%C4%9Fral%C4%B1)
+ * Constitutes mostly of its README, where the links are written.
+ * Has a clear structure and categorization of the repos it directs.
+ * Explanations are clear enough so that you can go there not knowing anything other than the task
+    you need to complete, and still most likely find what you're looking for.
+ * Simple but definitely star-worthy.
 
 # Phaser
  * https://github.com/photonstorm/phaser
