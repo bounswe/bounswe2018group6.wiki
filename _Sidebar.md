@@ -23,3 +23,8 @@
 # Research
 * [Git Research](https://github.com/bounswe/bounswe2018group6/wiki/Git-Research)
 * [Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories)
+
+# Templates
+* [Meeting Note Template](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template)
+* [Favorite Repository Template](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repo-Template)
+* Issue Template - Will be available soon.
