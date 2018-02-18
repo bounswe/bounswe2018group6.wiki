@@ -1,16 +1,21 @@
 # Favorite Repositories
 Below are repositories that we like their structure. More information can be found in the provided links.
 
-## Visual Studio Code
-Added to list by Ömer Kırbıyık
-- https://github.com/Microsoft/vscode
-- https://code.visualstudio.com
-- 511 contributors
+## [Visual Studio Code](https://github.com/Microsoft/vscode)
+Added to list by Ömer Kırbıyık 
+
+![](https://cloud.githubusercontent.com/assets/11839736/16642200/6624dde0-43bd-11e6-8595-c81885ba0dc2.png)
 - Even though it is relatively new project, a huge amount of commits done, 29576 commits as of now.
- ![](https://cloud.githubusercontent.com/assets/11839736/16642200/6624dde0-43bd-11e6-8595-c81885ba0dc2.png)
 - They have a comprehensive guide to those who would like to contribute Visual Studio Code. 
-- It's Wiki page is well organized such that it contains Roadmap, Iteration Plans, Release Process, Related Projects.
+- It's Wiki page is well-organized such that it contains Roadmap, Iteration Plans, Release Process, Related Projects.
 - They express the agenda of project clearly and put deadlines to tasks.
+- They have 511 contributors in this repository and the number of the contributors is increasing.
+- They indicate the ways of contributing including logging bugs, submitting pull requests, reporting issues, and creating suggestions. 
+- They wants contributors to use labels in pull requests effectively in order to improve the chances for merge.For this reason, they suggest the `help-wanted` or `bug` labels in pull requests.
+- The issue section is used effectively. Issues are replied by the other developers quickly and the labels for issues are so clear that some who look this repository first can select and find the issue he searches easily.  
+- https://code.visualstudio.com
+
+
 
 # Tensorflow 
 Added to list by [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
