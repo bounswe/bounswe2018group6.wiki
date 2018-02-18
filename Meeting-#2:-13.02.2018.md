@@ -54,8 +54,8 @@
  * A meeting will be arranged with our project assistant who is Meriç Turan.
  * A [Skype Meeting](https://github.com/bounswe/bounswe2018group6/wiki/Skype-Meeting-%231:-14.02.2018) will be done on 14th of February, 21:00.
 
-# Who Will Do What 
+# Who Will Do What Until When
 
-    * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) = Document the Meeting #2 until 13th of February until 23:59.
-    * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) = Create a new page as **Communication Plan** until 16th of February, until 23:59.
-    * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) = Revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
+    * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) will document the Meeting #2 until 13th of February until 23:59.
+    * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) will create a new page as **Communication Plan** until 16th of February, until 23:59.
+    * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
