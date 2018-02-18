@@ -56,6 +56,6 @@
 
 # Who Will Do What 
 
-    * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık): Document the Meeting #2 until 13th of February until 23:59.
-    * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan): Create a new page as **Communication Plan** until 16th of February, until 23:59.
-    * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç): Revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
+    * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) = Document the Meeting #2 until 13th of February until 23:59.
+    * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) = Create a new page as **Communication Plan** until 16th of February, until 23:59.
+    * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) = Revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
