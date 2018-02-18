@@ -30,7 +30,7 @@
  * We talked about the last lecture because we thought that having something was not precise. This caused us to wobble about GitHub and Homework 1. To overcome this, we took some desicions to make our repository more clear;
       - Do not choose common favorite repository, everybody will choose his/her own favorite repository/repositories. This must be done and addded to GitHub until 14th of February, 23:59.
       - Everybody will revise his/her personal wiki page. This must be done until 14th of February, 23:59.
-      - * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
+      -  [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
 
  * We determined exact communication platform that will be used regularly. Those are **Slack** and **GitHub** 's own project system. To do this, [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) opened a group project page. 
 
