@@ -1,5 +1,5 @@
 | Audience | Purpose/Message | Delivery Method | Where | Delivery Frequency | Communicator |
-| :------: | :-------------: | :-------------: | :---: | :----------------: | :----------: |
+| :------: | :-------------: | :------: | :---: | :------: | :----------: |
 | All team members | Review last week and plan current week's tasks  | In-Person meeting | CMPE Lounge | Every Monday at 12.00 | Team member who is assigned during last week's meeting |
 | All team members | Discuss latest updates (if any) and challanges we might faced | Online | Skype | Every Thursday at 22.00 | Team member who is assigned during last week's meeting |
 | All team members | Collaborate on tasks that need input from every team member | Online | Slack | When needed | Any team member |
