@@ -16,26 +16,29 @@ Added to list by Ömer Kırbıyık
 - https://code.visualstudio.com
 
 
-
-# Tensorflow 
+# [Tensorflow](https://github.com/tensorflow/tensorflow)
 Added to list by [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
-- https://github.com/tensorflow/tensorflow
-- https://www.tensorflow.org/
-- 1326 contributors
-- Tensorflow is a great framework and open source software library to do numerical computations easily, especially in Deep Learning.
+
  ![](https://camo.githubusercontent.com/ee91ac3c9f5ad840ebf70b54284498fe0e6ddb92/68747470733a2f2f7777772e74656e736f72666c6f772e6f72672f696d616765732f74665f6c6f676f5f7472616e73702e706e67)
+- Tensorflow is a great framework and open source software library to do numerical computations easily, especially in Deep Learning.
 - Tensorflow has a clear Readme that enables us to use framework easily. Also, it serves their library that is compatible with both GPU and CPU. 
 - It has the large number of labels in label section which may cause to follow hard. But, labels are divided so clearly so that some understanding their usage use the issues section. 
 - Also, there are scores of people contributing this open source library, which makes Tensorflow to be big platform.
+- They have 1337 contributors that is very good number for repository.
+- They give the links of their official website, their own released papers, and their courses in different platforms, which is very helpful for people who want to begin learning this framework.
+- In contrast, they have no wiki page explaining the process of this project and give clear and good information about it. For this reason, the only documentation of Tensorflow is Readme which is not give enough information to understand all process from past to present.
+- https://www.tensorflow.org/
 
-## Node.js
-Added to list by [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilma%C3%A7)
-- https://github.com/nodejs/node
-- https://nodejs.org/en/
-- 1918 contributors
-- Node is a rapidly growing repository making use of Javascript on the server side with high performance.
+## [Node.js](https://github.com/nodejs/node)
+Added to list by [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilma%C3%A7) 
+
 <img src="https://camo.githubusercontent.com/9c24355bb3afbff914503b663ade7beb341079fa/68747470733a2f2f6e6f64656a732e6f72672f7374617469632f696d616765732f6c6f676f2d6c696768742e737667" alt="None.js Logo" style="width: 100px;"/>
 
+- Node is a rapidly growing repository making use of Javascript on the server side with high performance.
 - Since its launch in 2009, more than 11k pull requests accepted and more than 460 versions are released on GitHub.
 - It has a minimalist but detailed and well-defined labeling system.
 - There is a detailed documentation on the repository. Additionally, it has a large contribution community consisting of different languages as well.
+- 1918 contributors participate to improve this project, which is very good number among open-source project.
+- 21164 commits are done by developers so that they develop their projects and commit the improvements regularly. Therefore, we can see lots of checkpoint easily.
+- Node.js has 126 branches, that enables developers to handle version management easily. In addition, they entitle their version clearly. 
+- https://nodejs.org/en/
