@@ -42,3 +42,17 @@ Added to list by [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018gro
 - 21164 commits are done by developers so that they develop their projects and commit the improvements regularly. Therefore, we can see lots of checkpoint easily.
 - Node.js has 126 branches, that enables developers to handle version management easily. In addition, they entitle their version clearly. 
 - https://nodejs.org/en/
+
+## [Scikit-learn](https://github.com/scikit-learn/scikit-learn)
+Added to list by Atıf Emre Yüksel
+
+![](https://github.com/scikit-learn/scikit-learn/blob/master/doc/logos/scikit-learn-logo.png)
+
+- Scikit-learn is a python module for machine learning built on the SciPy, which is library for scientific computation, and the project was in 2007 by David Cournapeau.
+- This is a Google Summer of Code project so that they are scores of contributors to develop this repository.
+- The Readme is very clear and useful to install and handle the dependency problem encountered by developers. Moreover, they serve help and support section in Readme in order to utilize the repository and its documentation.
+- They have merely 20 branches that make difficult to handle the version management and follow the new features adding to specific version.
+- They have great and well-organized wiki so that developers can easily search some details and the process of project on wiki. They create some useful template about how to write docs, how to make a release for developers, how to contribute this project. 
+- They use the projects section in repository effectively and they specialize the titles of the cards in project in order to find more efficient way to handle the issues. 
+- The labels using in issues section is not sufficient to manage this project completely and solve the problems quickly. They follow a different way to use labels according to the common names of labels.
+- http://scikit-learn.org/stable/
