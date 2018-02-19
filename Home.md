@@ -12,7 +12,7 @@ We will share birth of our project stage by stage in this Wiki.
 # Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
 * [Meeting #2](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%232:-13.02.2018)
-  * [Meeting #2.1 (on Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Skype-Meeting-%231:-14.02.2018)
+  * [Meeting #2.1 (on Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting%232.2:-14.02.2018-(Skype))
 * [Customer Meeting #1: 15.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Customer-Meeting-%231:-15.02.2018)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%233-Report)
 
