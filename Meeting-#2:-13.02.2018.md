@@ -52,7 +52,7 @@
  * Personal work deadlines will be more strict.
  * We will create a plan about requirements and share the parts between all participants in the group. (We love solidarity!)
  * A meeting will be arranged with our project assistant who is Meriç Turan.
- * A [Skype Meeting](https://github.com/bounswe/bounswe2018group6/wiki/Skype-Meeting-%231:-14.02.2018) will be done on 14th of February, 21:00.
+ * A [Skype Meeting](https://github.com/bounswe/bounswe2018group6/wiki/Meeting%232.2:-14.02.2018-(Skype)) will be done on 14th of February, 21:00.
 
 # Who Will Do What Until When
 
