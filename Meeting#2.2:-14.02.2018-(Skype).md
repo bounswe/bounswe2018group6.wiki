@@ -1,12 +1,8 @@
 # Details
 
-## Date & Time
- * 14th of February, 2018 
- * 21:00-23:00
-
-## Location 
- * On Skype
-
+ * **Date:** 14th of February, 2018 
+ * **Time:** 21:00-23:00
+ * **Location:** On Skype
 
 ## Attendees
 
