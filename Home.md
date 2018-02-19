@@ -17,6 +17,7 @@ We will share birth of our project stage by stage in this Wiki.
 * [Meeting #3](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%233-Report)
 
 # Team Members
+![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/team_photo_1.jpg?raw=true)
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
 * [Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-%C3%96zden)
