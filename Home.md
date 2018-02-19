@@ -16,13 +16,13 @@ We will share birth of our project stage by stage in this Wiki.
 * [Customer Meeting #1: 15.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Customer-Meeting-%231:-15.02.2018)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%233-Report)
 
-# Group Members
-* [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
-* [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/%C3%96mer-K%C4%B1rb%C4%B1y%C4%B1k)
-* [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-A%C4%9Fral%C4%B1)
-* [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
-* [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Ak%C3%B6zcan)
-* [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-I%C5%9F%C4%B1k)
-* [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
+# Team Members
+* [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
+* [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
 * [Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-%C3%96zden)
-* [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilma%C3%A7)
+* [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
+* [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
+* [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
+* [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
+* [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
+* [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
