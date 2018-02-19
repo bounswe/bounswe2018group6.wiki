@@ -25,6 +25,6 @@
 * [Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories)
 
 # Templates
-* [Meeting Note Template](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template)
+* [Meeting Note Template](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template) ([Example](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template-Example))
 * [Favorite Repository Template](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repo-Template)
-* Issue Template (Will be available soon)
+* Issue Template (Will be available [soon](https://github.com/bounswe/bounswe2018group6/issues/6))
