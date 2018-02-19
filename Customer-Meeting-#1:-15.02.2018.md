@@ -1,12 +1,8 @@
 # Details
 
-## Date & Time
- * 15th of February, 2018 
- * 16:10-17:30
-
-## Location 
- * Boğaziçi University, North Campus, Computer Engineering Building, A4 Lab
-
+ * **Date:** 15th of February, 2018  
+ * **Time:** 16:10-17:30
+ * **Location:** Boğaziçi University, North Campus, Computer Engineering Building, A4 Lab
 
 ## Attendees
 
@@ -42,7 +38,7 @@
       - Every user can attend the events without encountering any blocking by platform.
  * We asked about whether users can block the others or not. Customer expected to use blocking mechanism in the platform.
 
-# Desicions Taken
+# Decisions Taken
  
  * Events shall be created merely in the platform. They shall not be pulled from other platforms. 
  * Admin panel can be added in the next part of the project. It is not necessary at the moment.
