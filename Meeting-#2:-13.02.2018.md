@@ -1,12 +1,8 @@
-# Details
+## Details
 
-## Date & Time
- * 13th of February, 2018 
- * 10:30-11:45
-
-## Location 
- * Boğaziçi University, North Campus, Computer Engineering Building, Student Lounge
-
+ * **Date**: Tuesday Feb 13, 2018 
+ * **Time**: 10:30-11:45
+ * **Location**: Boğaziçi University, North Campus, Computer Engineering Building, Student Lounge
 
 ## Attendees
 
@@ -17,7 +13,7 @@
  * [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
  * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
 
-# Agenda
+## Agenda
 
  * Reviewing the last lecture
  * Discussing about our minuses for Homework 1
@@ -25,10 +21,10 @@
  * Determining exact meeting date & time
  * Discussing about Project and Homework 2
  
-# Discussion
+## Discussion
  
- * We talked about the last lecture because we thought that having something was not precise. This caused us to wobble about GitHub and Homework 1. To overcome this, we took some desicions to make our repository more clear;
-      - Do not choose common favorite repository, everybody will choose his/her own favorite repository/repositories. This must be done and addded to GitHub until 14th of February, 23:59.
+ * We talked about the last lecture because we thought that having something was not precise. This caused us to wobble about GitHub and Homework 1. To overcome this, we took some decisions to make our repository more clear;
+      - Do not choose common favorite repository, everybody will choose his/her own favorite repository/repositories. This must be done and added to GitHub until 14th of February, 23:59.
       - Everybody will revise his/her personal wiki page. This must be done until 14th of February, 23:59.
       -  [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will revise the last meeting notes (Meeting #1) until 15th of February, 23:59.
 
@@ -46,7 +42,7 @@
 
  * We all re-read the lecture notes about requirements for part B in Homework 2. 
 
-# Desicions Taken
+## Decisions Taken
  
  * Agenda will be determined before the meetings.
  * Personal work deadlines will be more strict.
@@ -54,8 +50,10 @@
  * A meeting will be arranged with our project assistant who is Meriç Turan.
  * A [Skype Meeting](https://github.com/bounswe/bounswe2018group6/wiki/Meeting%232.2:-14.02.2018-(Skype)) will be done on 14th of February, 21:00.
 
-# Who Will Do What Until When
+## Tasks
 
-  * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) will **document the Meeting #2** until **13th of February, 23:59**.
-  * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) will **create** a new page as **Communication Plan** until **16th of February, 23:59**.
-  * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will **revise the last meeting notes** (Meeting #1) until **15th of February, 23:59**.
+| Person | Task | Deadline |
+|:------:|:----:|:--------:|
+| Zeynep Işık | Document Meeting #2 |  Tuesday<br>Feb 13, 2018 @23:59|
+| Mert Aközcan | Create Communication Plan |  Friday<br>Feb 16, 2018 @23:59|
+| Abdurrahman Dilmaç | Revise the last meeting notes |  Thursday<br>Feb 15, 2018 @23:59|
