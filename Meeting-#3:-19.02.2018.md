@@ -40,8 +40,7 @@
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will write Meeting#3 Report.
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) will integrate GitHub and Slack.
 
-
-* The team will meet over Skype to discuss homework#3 on Wednesday, Feb. 20 2018 at 21:00.
+* The team will meet over Skype to discuss homework#3 on Wednesday, Feb. 21 2018 at 21:00.
 * The team will find a fancy name for the project.
 
 # Tasks
