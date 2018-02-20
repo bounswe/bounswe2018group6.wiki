@@ -17,8 +17,8 @@
 
 # Resource
 * [Communication Plan](https://github.com/bounswe/bounswe2018group6/wiki/Communication-Plan)
-* [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group6/wiki/Requirements-Analysis)
+* [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
 
 # Research
 * [Git Research](https://github.com/bounswe/bounswe2018group6/wiki/Git-Research)
@@ -27,4 +27,4 @@
 # Templates
 * [Meeting Note Template](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template) ([Example](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template-Example))
 * [Favorite Repository Template](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repo-Template)
-* Issue Template (Will be available [soon](https://github.com/bounswe/bounswe2018group6/issues/6))
+* [Creating and Managing Issues](https://github.com/bounswe/bounswe2018group6/wiki/Creating-and-Managing-Issues)
