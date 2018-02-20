@@ -55,5 +55,5 @@
 | Person | Task | Deadline |
 |:------:|:----:|:--------:|
 | Zeynep Işık | Document Meeting #2 |  Tuesday<br>Feb 13, 2018 @23:59|
-| Mert Aközcan | Create Communication Plan |  Friday<br>Feb 16, 2018 @23:59|
 | Abdurrahman Dilmaç | Revise the last meeting notes |  Thursday<br>Feb 15, 2018 @23:59|
+| Mert Aközcan | Create Communication Plan |  Friday<br>Feb 16, 2018 @23:59|
