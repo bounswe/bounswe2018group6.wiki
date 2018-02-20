@@ -1,7 +1,7 @@
 ## Issue Title
 The title should be a sentence that describes a task about the project or a problem about the code as clear and short as possible.
 
-If the issue has a deadline, it should be appended to the title in the following format. [<day> <month>, <hour>.<minute>]
+If the issue has a deadline, it should be appended to the title in the following format. [day month, hour.minute]
 
 __Example title:__  
 Create a template for meeting notes. [18 Feb, 23.59]
