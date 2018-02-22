@@ -1,7 +1,7 @@
 # Details
 * **Date:** Monday Feb 5, 2017
 * **Time:** 14:00 - 15:15
-* **Location:** Bogazici University North Campus, Computer Engineering Building, Student Lounge
+* **Location:** Boğaziçi University, North Campus, Computer Engineering Building, Student Lounge
 
 ## Attendees
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
