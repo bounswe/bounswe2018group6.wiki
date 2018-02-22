@@ -1,7 +1,7 @@
 # Details
 * **Date:** Monday Feb 19, 2017
 * **Time:** 12:00 - 13:00
-* **Location:** Bogazici University North Campus, Computer Engineering Building, Student Lounge
+* **Location:** Boğaziçi University, North Campus, Computer Engineering Building, Student Lounge
 
 ## Attendees
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
@@ -13,11 +13,10 @@
 * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
 
 # Agenda
-* 
-* 
-* 
-* 
-* 
+* Discussing feedback on Requirements Analysis.
+* Glancing the homework#3.
+* Introducing new meeting notes template.
+* Discussing issues on GitHub.
 
 # Discussion
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) is managing this week's meetings.
@@ -31,7 +30,6 @@
     * Differentiate user and system roles more clearly.
   * The team will wait more feedback from the assistant and edit it more.
   * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç), [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) and [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente) will edit Requirements Analysis according to feedbacks.
-
 
 * The team agreed on new Meeting Note template, hence the issue was closed.
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel) will be editing all meeting notes according to new template.
