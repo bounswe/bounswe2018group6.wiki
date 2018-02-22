@@ -8,7 +8,7 @@
 
 **User:** A person who has an account on the community.
 
-**Event:** A page that has a certain place and a specific time interval fields.
+**Event:** A cultural meeting that has a certain place and a specific time interval fields such as theater, cinema demonstration, opera, concert, book discussion, etc.
 
 **Username:** A unique sequence of characters used to identify a user and allow access to the system.
 
@@ -28,14 +28,20 @@
 * #### 1.1.1.1 Sign-Up
   * 1.1.1.1.1 Users shall sign up by following one of the following procedures.
     * 1.1.1.1.1.1 Users shall provide a name, surname, username, password, e-mail address.
-      * 1.1.1.1.1.1.1 Users shall verify their e-mail addresses by following the steps in the
-                       confirmation mail sent by the system.
+      * 1.1.1.1.1.1.1 Users shall verify their e-mail addresses by following the steps in the confirmation mail sent by the system.
       * 1.1.1.1.1.1.2 Passwords shall be no shorter than 8 characters and no longer than 20 characters.
     * 1.1.1.1.1.2 Users shall sign up using their Facebook accounts.
+  * ##### 1.1.1.1.2 Account Verification
+    * 1.1.1.1.2.1 Users who wish to verify that their account belongs to an
+	existing person with a corresponding profile information should be able to
+	do so by following the procedure determined by the system.
 
 * #### 1.1.1.2 Login
   * 1.1.1.2.1 Users shall login using their username and password.
   * 1.1.1.2.2 Users shall login using their Facebook account.
+  * ##### 1.1.1.2.3 Resetting Password
+    * 1.1.1.2.3.1 In case of a user forget the account password, a password reset link is to be sent to the user's email address.
+	* 1.1.1.2.3.2 A user who gets a reset link should be able to reset the password by going the unique link provided in the email.
 
 * #### 1.1.1.3 Profile
   * 1.1.1.3.1 Users shall have profile which includes but not limited to their information bio, interests.
@@ -43,7 +49,7 @@
 
 * #### 1.1.1.4 Contribution
   * 1.1.1.4.1 Users shall be able to create items such as events and add photos and edit performing artist, location, date, price information.
-  * 1.1.1.4.2 Users shall be able to subscribe to events.
+  * 1.1.1.4.2 Users shall be able to follow events.
   * 1.1.1.4.3 Users shall be able to share events.
   * 1.1.1.4.4 Users shall be able to comment on events and other users' profile.
   * 1.1.1.4.5 Users shall be able to mark their attendance status to the events.
@@ -54,10 +60,18 @@
 * #### 1.1.1.6 Tagging
   * 1.1.1.6.1 Users shall be able to tag their items such as creating a tag or using an existing one.
 
-* #### 1.1.1.7 Search
+* #### 1.1.1.7 Searching
   * 1.1.1.7.1 Users should be able to search users and events semantically by means of the following services.
     * 1.1.1.7.1.1 They shall be able to make location-based filtering.
-    * 1.1.1.7.1.2 They sahll be able to make tags filtering.
+    * 1.1.1.7.1.2 They shall be able to make tags filtering.
+
+* #### 1.1.1.8 Notifications
+  * 1.1.1.8.1 Users should be able to get notifications such as friends requests, event invites, private messages from other users, event changes.
+
+* #### 1.1.1.9 Blocking
+  * 1.1.1.9.1 Users should be able to block certain events and users.
+  * 1.1.1.9.2 A blocked user by another user shall not be able to see each other's profile and items.
+
 
 ### 1.1.2 Guest User Requirements
 * 1.1.2.1 Guest users shall be able to only view events and actions done by members.
@@ -65,36 +79,41 @@
 
 
 ## 1.2. System Requirements
-* ### 1.2.1 User Interface
-  * 1.2.1.1 The system should make use of functionalities defined in Section 1.1 by means of icons.
 
-* ### 1.2.2 Content
-  * 1.2.2.1 Users shall have freedom to create, edit, and delete an item.
-  * 1.2.2.2 Users shall be able to edit their events.
+* ### 1.2.1 Content
+  * 1.2.1.1 Users shall have freedom to create, edit, and delete an item.
+  * 1.2.1.2 Users shall be able to edit their events.
 
-* ### 1.2.3 Recommendations
-  * 1.2.3.1 Users shall be able to get recommendations for events based on their event histories.
+* ### 1.2.2 Recommendations
+  * 1.2.2.1 Users shall be able to get recommendations for events based on their event histories.
 
-* ### 1.2.4 Annotations
-  * 1.2.4.1 Users shall be able to annotate the event information and multimedia that may have been added to an 
-             event page with explanations, questions, answers, geographical references and links.
+* ### 1.2.3 Annotations
+  * 1.2.3.1 Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references and links.
+
+* ### 1.2.4 Search
+  * 1.2.4.1 System shall be able to perform semantic searches as specified by the users.
+
 
 # 2. Non-Functional Requirements
 ## 2.1 Security and Reliability
   * 2.1.1 Data of users shall be protected and used according to [LAW ON THE PROTECTION OF PERSONAL DATA](http://www.kvkk.gov.tr/en/docs/regulation-6698.pdf)([KİŞİSEL VERİLERİN KORUNMASI KANUNU](https://www.tbmm.gov.tr/kanunlar/k6698.html))
-  * 2.1.2 System shall be protected against DDoS using reCAPTCHA.
+  * 2.1.2 System shall be protected against DDoS.
   * 2.1.3 SSL certificate shall be provided.
-  * 2.1.4 Periodic backups shall be taken to ensure data is safe and sound.
+  * 2.1.4 Weekly periodic backups shall be taken to ensure data is safe and sound.
+
 ## 2.2 Performance
   * 2.2.1 The system should be able to respond to requests within 1 second.
   * 2.2.2 100 requests per seconds should be responded.
+
 ## 2.3 Availability
   * 2.3.1 Project shall be available on both Android and Web platform.
-  * 2.3.2 Compatibility with Google Chrome, Opera([Chromium based browsers](https://github.com/chromium/chromium)), and Firefox should be ensured.
+  * 2.3.2 Compatibility with Google Chrome, Opera([Chromium based browsers](https://github.com/chromium/chromium)), Firefox, Safari and Edge should be ensured.
   * 2.3.3 The system should be guaranteed to be accessible always except for maintenance times.
+
 ## 2.4 Database
   * 2.4.1 Data shall be held in a secure database.
   * 2.4.2 Database hierarchy shall be constructed in such a way that efficiency and privacy of user data is protected.
+
 ## 2.5 Annotations 
   * 2.5.1 [The W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) shall be used for annotation.
   * 2.5.2 The annotations shall be stored and retrieved based on [Linked Data Platform](http://linkeddata.org/toexaminesomeofthedatapresentononlinkeddata).
