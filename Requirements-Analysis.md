@@ -25,52 +25,52 @@
 # 1. Functional Requirements
 ## 1.1. User Requirements
 ### 1.1.1 Member User Requirements
-* ####  Sign-Up
-  *  Users shall sign up by following one of the following procedures.
-    *  Users shall provide a name, surname, username, password, e-mail address.
-      *  Users shall verify their e-mail addresses by following the steps in the confirmation mail sent by the system.
-      *  Passwords shall be no shorter than 8 characters and no longer than 20 characters.
-    *  Users shall sign up using their Facebook accounts.
-  * #####  Account Verification
-    *  Users who wish to verify that their account belongs to an
+* #### 1.1.1.1 Sign-Up
+  * 1.1.1.1.1 Users shall sign up by following one of the following procedures.
+    * 1.1.1.1.1.1 Users shall provide a name, surname, username, password, e-mail address.
+      * 1.1.1.1.1.1.1 Users shall verify their e-mail addresses by following the steps in the confirmation mail sent by the system.
+      * 1.1.1.1.1.1.2 Passwords shall be no shorter than 8 characters and no longer than 20 characters.
+    * 1.1.1.1.1.2 Users shall sign up using their Facebook accounts.
+  * ##### 1.1.1.1.2 Account Verification
+    * 1.1.1.1.2.1 Users who wish to verify that their account belongs to an
 	existing person with a corresponding profile information should be able to
 	do so by following the procedure determined by the system.
 
-* ####  Login
-  *  Users shall login using their username and password.
-  *  Users shall login using their Facebook account.
-  * #####  Resetting Password
-    *  In case of a user forget the account password, a password reset link is to be sent to the user's email address.
-	*  A user who gets a reset link should be able to reset the password by going the unique link provided in the email.
+* #### 1.1.1.2 Login
+  * 1.1.1.2.1 Users shall login using their username and password.
+  * 1.1.1.2.2 Users shall login using their Facebook account.
+  * ##### 1.1.1.2.3 Resetting Password
+    * 1.1.1.2.3.1 In case of a user forget the account password, a password reset link is to be sent to the user's email address.
+	* 1.1.1.2.3.2 A user who gets a reset link should be able to reset the password by going the unique link provided in the email.
 
-* #### Profile
-  * Users shall have profile which includes but not limited to their information bio, interests.
-  * Users should be able to edit their profiles.
+* #### 1.1.1.3 Profile
+  * 1.1.1.3.1 Users shall have profile which includes but not limited to their information bio, interests.
+  * 1.1.1.3.2 Users should be able to edit their profiles.
 
-* #### Contribution
-  * Users shall be able to create items such as events and add photos and edit performing artist, location, date, price information.
-  * Users shall be able to follow events.
-  * Users shall be able to share events.
-  * Users shall be able to comment on events and other users' profile.
-  * Users shall be able to mark their attendance status to the events.
+* #### 1.1.1.4 Contribution
+  * 1.1.1.4.1 Users shall be able to create items such as events and add photos and edit performing artist, location, date, price information.
+  * 1.1.1.4.2 Users shall be able to follow events.
+  * 1.1.1.4.3 Users shall be able to share events.
+  * 1.1.1.4.4 Users shall be able to comment on events and other users' profile.
+  * 1.1.1.4.5 Users shall be able to mark their attendance status to the events.
 
-* #### Messaging
-  * Users shall be able to send private messages to other users.
+* #### 1.1.1.5 Messaging
+  * 1.1.1.5.1 Users shall be able to send private messages to other users.
 
-* #### Tagging
-  * Users shall be able to tag their items such as creating a tag or using an existing one.
+* #### 1.1.1.6 Tagging
+  * 1.1.1.6.1 Users shall be able to tag their items such as creating a tag or using an existing one.
 
-* ####  Searching
-  * Users should be able to search users and events semantically by means of the following services.
-    * They shall be able to make location-based filtering.
-    * They shall be able to make tags filtering.
+* #### 1.1.1.7 Searching
+  * 1.1.1.7.1 Users should be able to search users and events semantically by means of the following services.
+    * 1.1.1.7.1.1 They shall be able to make location-based filtering.
+    * 1.1.1.7.1.2 They shall be able to make tags filtering.
 
-* #### Notifications
-  * Users should be able to get notifications such as friends requests, event invites, private messages from other users, event changes.
+* #### 1.1.1.8 Notifications
+  * 1.1.1.8.1 Users should be able to get notifications such as friends requests, event invites, private messages from other users, event changes.
 
-* #### Blocking
-  * Users should be able to block certain events and users.
-  * A blocked user by another user shall not be able to see each other's profile and items.
+* #### 1.1.1.9 Blocking
+  * 1.1.1.9.1 Users should be able to block certain events and users.
+  * 1.1.1.9.2 A blocked user by another user shall not be able to see each other's profile and items.
 
 
 ### 1.1.2 Guest User Requirements
