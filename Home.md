@@ -1,13 +1,8 @@
-**Welcome to the Bounswe 2018 Group6 project wiki!**
+**Welcome to Cultidate Project Wiki!**
 
-This project aims to create a social platform for people who like to attend
-cultural activities. It lets people control, share, and follow cultural
-activities, namely going to theater plays, musicals, exhibitions, museums,
-and traveling abroad or home, in a single platform. It will be an interactive
-platform that allows users to share their experiences, get recommendations
-and notifications.
+This project aims to create a social platform for people who like to attend cultural activities. It lets people control, share, and follow cultural activities, namely going to theater plays, musicals, exhibitions, museums, and traveling abroad or home, in a single platform. It will be an interactive platform that allows users to share their experiences, get recommendations and notifications.
 
-We will share birth of our project stage by stage in this Wiki.
+We will be sharing the birth of our project stage by stage on this Wiki.
 
 # Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
