@@ -1,1 +1,1 @@
-tbu
+![gantt chart](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/gantt_chart.png)
