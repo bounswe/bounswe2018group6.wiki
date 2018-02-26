@@ -1,24 +1,40 @@
 # Glossary
 
-**Community:** A group of people sharing the same or similar interests and having communication or/and collaboration among themselves.
+**Admin:** A person who is responsible for the sustainability of the system.
 
-**System:** The whole environment of Cultidate project project including Web, Mobile, server-side, databases, cold storages.
-
-**Guest:** A person who is not registered and not having user privileges but viewing public pages.
-
-**User:** A person who has an account on the community.
-
-**Event:** A cultural meeting that has a certain place and a specific time interval fields such as theater, cinema demonstration, opera, concert, book discussion, etc.
+**Admin panel:** The interface for admin owing to interact with the system easily.
 
 **Annotation:** Explanatory content attached to an event compatible with W3C standards.
 
-**Username:** User specific unique characters to identify a user.
+**Comment:** The response of users about activities of the other users or their profile, which can be voted by the others. 
+
+**Community:** A group of people sharing the same or similar interests and having communication or/and collaboration among themselves.
+
+**Database:** An organised collection of data to store users' data safely.
+
+**Event:** A cultural meeting that has a certain place and a specific time interval fields such as theater, cinema demonstration, opera, concert, book discussion, etc.
+
+**Event history:** History of events which the user attends in the past, which is shown in his/her profile.
+
+**Guest:** A person who is not registered and not having user privileges but viewing public pages.
+
+**Item:** An article, an image or basically anything a user shares on the platform.
 
 **Password:** Minimum 8 maximum 20 characters of secret sequence used to identify a user and grant the user with member user abilities.
 
+**Profile:** Profile: A number of specific information about a user containing his/her interests and events s/he attends.
+
+**Recommendation:** Suggesting a event liked by a user to other users or recommending users to follow. 
+
+**System:** The whole environment of Cultidate project project including Web, Mobile, server-side, databases, cold storages.
+
 **Tag:** A descriptive word or phrase to define an item defined and can be searched better.
 
-**Item:** An article, an image or basically anything a user shares on the platform.
+**User:** A person who has an account on the community.
+
+**Username:** User specific unique characters to identify a user.
+
+**Vote:** Rating system allowing users to vote and comment the other users or events positively or negatively.
 
 # 1. Functional Requirements
 ## 1.1. User Requirements
