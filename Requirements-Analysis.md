@@ -1,26 +1,24 @@
 # Glossary
 
-**Community:** A number of people who share some goals, yet they have individual interests, talents, characteristics.
+**Community:** A group of people sharing the same or similar interests and having communication or/and collaboration among themselves.
 
-**System:** The whole of web and android platform on which the community interacts.
+**System:** The whole environment of Cultidate project project including Web, Mobile, server-side, databases, cold storages.
 
-**Guest:** A person who is not a member of the community but a visitor.
+**Guest:** A person who is not registered and not having user privileges but viewing public pages.
 
 **User:** A person who has an account on the community.
 
 **Event:** A cultural meeting that has a certain place and a specific time interval fields such as theater, cinema demonstration, opera, concert, book discussion, etc.
 
-**Username:** A unique sequence of characters used to identify a user and allow access to the system.
+**Annotation:** Explanatory content attached to an event compatible with W3C standards.
 
-**Password:** A secret sequence of characters used by users to prove their right to enter the system.
+**Username:** User specific unique characters to identify a user.
 
-**Profile:** A number of specific information about a user.
+**Password:** Minimum 8 maximum 20 characters of secret sequence used to identify a user and grant the user with member user abilities.
 
-**Tag:** A descriptive word or phrase applied to an item.
+**Tag:** A descriptive word or phrase to define an item defined and can be searched better.
 
 **Item:** An article, an image or basically anything a user shares on the platform.
-
-**Annotation:** Explanatory content attached to an item.
 
 # 1. Functional Requirements
 ## 1.1. User Requirements
