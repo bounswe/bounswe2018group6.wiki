@@ -16,6 +16,7 @@ We will share birth of our project stage by stage in this Wiki.
 * [Customer Meeting #1: 15.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Customer-Meeting-%231:-15.02.2018)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%233-Report)
     * [Meeting#3.2: 21.02.2018 (Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting%233.2:-21.02.2018-(Skype))
+* [Meeting #4: 26.02.2018](#) (upcoming)
 
 # Team Members
 ![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/team_photo_1.jpg?raw=true)
