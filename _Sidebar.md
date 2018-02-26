@@ -16,9 +16,10 @@
 * [Meeting #3: 19.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%233:-19.02.2018)
 
 # Resource
+* [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group6/wiki/Communication-Plan)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group6/wiki/Requirements-Analysis)
-* [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
+* [Project Plan](https://github.com/bounswe/bounswe2018group6/wiki/Project-Plan)
 
 # Research
 * [Git Research](https://github.com/bounswe/bounswe2018group6/wiki/Git-Research)
