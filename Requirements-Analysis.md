@@ -120,19 +120,24 @@
 
 # 2. Non-Functional Requirements
 ## 2.1 Security and Reliability
-* 2.1.1 Data of users shall be protected and used according to [LAW ON THE PROTECTION OF PERSONAL DATA](http://www.kvkk.gov.tr/en/docs/regulation-6698.pdf)([KİŞİSEL VERİLERİN KORUNMASI KANUNU](https://www.tbmm.gov.tr/kanunlar/k6698.html))
-* 2.1.2 System shall be protected against DDoS.
-* 2.1.3 SSL certificate shall be provided.
-* 2.1.4 Weekly periodic backups shall be taken to ensure data is safe and sound.
+* 2.1.1 Data of users shall be protected and used according to [LAW ON THE PROTECTION OF PERSONAL DATA](http://www.kvkk.gov.tr/en/docs/regulation-6698.pdf) ([Kişisel Verilerin Korunması Kanunu](https://www.tbmm.gov.tr/kanunlar/k6698.html))
+* 2.1.2 SSL certificate shall be provided on all pages.
+* 2.1.3 Users' email addresses shall not be reachable by other users or the public.
+* 2.1.4 Users' passwords shall be stored with encryption in the database.
+* 2.1.5 Users shall get notification emails when they change their password.
+* 2.1.5 Captcha method shall be enabled while registering to prevent malicious bots.
+* 2.1.6 System shall be protected against DDoS.
+* 2.1.7 Weekly periodic backups shall be taken to ensure data is safe and sound.
 
 ## 2.2 Performance
-* 2.2.1 The system should be able to respond to requests within 1 second.
+* 2.2.1 The system should be able to respond to requests within 4 seconds.
 * 2.2.2 100 requests per seconds should be responded.
 
 ## 2.3 Availability
-* 2.3.1 Project shall be available on both Android and Web platform.
-* 2.3.2 Compatibility with Google Chrome, Opera([Chromium based browsers](https://github.com/chromium/chromium)), Firefox, Safari and Edge should be ensured.
-* 2.3.3 The system should be guaranteed to be accessible always except for maintenance times.
+* 2.3.1 Project interface language shall be English.
+* 2.3.2 Project shall be available on both Android and Web platform.
+* 2.3.3 Compatibility with Google Chrome, Opera([Chromium based browsers](https://github.com/chromium/chromium)), Firefox, Safari and Edge should be ensured.
+* 2.3.4 The system should be guaranteed to be accessible always except for maintenance times.
 
 ## 2.4 Database
 * 2.4.1 Data shall be held in a secure database.
