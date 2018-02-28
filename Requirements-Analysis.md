@@ -16,6 +16,10 @@
 
 **Event history:** History of events which the user attends in the past, which is shown in his/her profile.
 
+**Follow:** Users can follow the events attended by the specific user and his/her profile by this feature. 
+
+**Google Maps API:** Data gives you exact real-time information for locations, mapping, and navigation. 
+
 **Guest:** A person who is not registered and not having user privileges but viewing public pages.
 
 **Item:** An article, an image or basically anything a user shares on the platform.
@@ -25,6 +29,8 @@
 **Profile:** Profile: A number of specific information about a user containing his/her interests and events s/he attends.
 
 **Recommendation:** Suggesting a event liked by a user to other users or recommending users to follow. 
+
+**Sign-up:** When a new user registers by giving intended personal information by system.
 
 **System:** The whole environment of Cultidate project project including Web, Mobile, server-side, databases, cold storages.
 
