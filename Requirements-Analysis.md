@@ -43,7 +43,8 @@
   * 1.1.1.1.1 Users shall sign up by following one of the following procedures.
     * 1.1.1.1.1.1 Users shall provide a name, surname, username, password, e-mail address.
       * 1.1.1.1.1.1.1 Users shall verify their e-mail addresses by following the steps in the confirmation mail sent by the system.
-      * 1.1.1.1.1.1.2 Passwords shall be no shorter than 8 characters and no longer than 20 characters.
+	  * 1.1.1.1.1.1.2 User emails and usernames shall be unique.
+      * 1.1.1.1.1.1.3 Passwords shall be no shorter than 8 characters and no longer than 20 characters.
     * 1.1.1.1.1.2 Users shall sign up using their Facebook accounts.
   * ##### 1.1.1.1.2 Account Verification
     * 1.1.1.1.2.1 Users who wish to verify that their account belongs to an
@@ -125,9 +126,9 @@
 * 2.1.3 Users' email addresses shall not be reachable by other users or the public.
 * 2.1.4 Users' passwords shall be stored with encryption in the database.
 * 2.1.5 Users shall get notification emails when they change their password.
-* 2.1.6 Captcha method shall be enabled while registering to prevent malicious bots.
-* 2.1.7 System shall be protected against DDoS.
-* 2.1.8 Weekly periodic backups shall be taken to ensure data is safe and sound.
+* 2.1.5 Captcha method shall be enabled while registering to prevent malicious bots.
+* 2.1.6 System shall be protected against DDoS.
+* 2.1.7 Weekly periodic backups shall be taken to ensure data is safe and sound.
 
 ## 2.2 Performance
 * 2.2.1 The system should be able to respond to requests within 4 seconds.
