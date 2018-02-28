@@ -98,6 +98,7 @@
 * ### 1.2.1 Content
   * 1.2.1.1 Users shall have freedom to create, edit, and delete an item.
   * 1.2.1.2 Users shall be able to edit their events.
+  * 1.2.1.3 The system shall provide an enough information about artist, event date, and event price.
 
 * ### 1.2.2 Recommendations
   * 1.2.2.1 Users shall be able to get recommendations for events based on their event histories.
@@ -112,11 +113,18 @@
 * ### 1.2.4 Search
   * 1.2.4.1 System shall be able to perform semantic searches as specified by the users.
   * 1.2.4.2 The application should allow semantic search to be used.
+  * 1.2.4.3 System shall protect and hide users' information among the users if one of them blocks the other.
+  * 1.2.4.4 System should be able to show number of followers of a user while searching.
+  * 1.2.4.5 System should be able to use the given location when user searches events in platform.
 
 * ### 1.2.5 Database
   * 1.2.5.1 System shall store data in the database.
-  * 1.2.5.2 System shall update data in the database
+  * 1.2.5.2 System shall update data in the database.
   * 1.2.5.3 System should make integrity check once in two weeks to prevent data loss.
+
+* ### 1.2.6 Voting
+  * 1.2.6.1 System shall be able to store voting data coming from users.
+  * 1.2.6.2 System shall be able to retrieve voting data coming from users.
 
 
 # 2. Non-Functional Requirements
