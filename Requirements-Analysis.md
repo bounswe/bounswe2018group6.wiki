@@ -129,6 +129,7 @@
 * 2.1.5 Captcha method shall be enabled while registering to prevent malicious bots.
 * 2.1.6 System shall be protected against DDoS.
 * 2.1.7 Weekly periodic backups shall be taken to ensure data is safe and sound.
+* 2.1.8 In case of server failure and in the need, the system shall be restored with the latest backup.
 
 ## 2.2 Performance
 * 2.2.1 The system should be able to respond to requests within 4 seconds.
