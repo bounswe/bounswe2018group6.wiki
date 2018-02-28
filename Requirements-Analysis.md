@@ -132,6 +132,7 @@
 ## 2.2 Performance
 * 2.2.1 The system should be able to respond to requests within 4 seconds.
 * 2.2.2 100 requests per seconds should be responded.
+* 2.2.3 The system shall be able to serve at least 20000 members.
 
 ## 2.3 Availability
 * 2.3.1 Project interface language shall be English.
