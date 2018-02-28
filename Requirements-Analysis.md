@@ -163,5 +163,16 @@
 ## 2.5 Annotations 
 * 2.5.1 [The W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) shall be used for annotation.
 * 2.5.2 The annotations shall be stored and retrieved based on [Linked Data Platform](http://linkeddata.org/toexaminesomeofthedatapresentononlinkeddata).
- * 2.5.3 JSON-LD format shall be used for annotation representation according to W3 documentation.
+* 2.5.3 JSON-LD format shall be used for annotation representation according to W3 documentation.
 * 2.5.4 The annotations shall be tested by test team to ensure that they work correctly.
+
+## 2.6 Accessibility
+* 2.6.1 The system shall be accessible on Android and web platforms.
+* 2.6.2 The web platform shall be responsive to screen sizes with various sizes.
+* 2.6.3 The system shall have different kinds of themes such as night, day and color-blindness themes.
+
+## 2.7 Version
+* 2.7.1 The application should be support XX(will be updated) or higher Android version.
+
+## 2.8 Localization
+* 2.8.1 The system will be accessible by native Turkish and English users.
