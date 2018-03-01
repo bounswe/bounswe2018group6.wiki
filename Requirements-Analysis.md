@@ -102,9 +102,10 @@
 ## 1.2. System Requirements
 
 * ### 1.2.1 Content
-  * 1.2.1.1 Users shall have freedom to create, edit, and delete an item.
-  * 1.2.1.2 Users shall be able to edit their events.
-  * 1.2.1.3 The system shall provide an enough information about artist, event date, and event price.
+  * 1.2.1.1 Users shall have freedom to create an item and an event.
+  * 1.2.1.2 Users shall be able to delete their items and events.
+  * 1.2.1.3 Users shall be able to edit their items and events.
+  * 1.2.1.4 The system shall provide an enough information about artist, event date, and event price.
 
 * ### 1.2.2 Recommendations
   * 1.2.2.1 Users shall be able to get recommendations for events based on their event histories.
