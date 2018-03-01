@@ -180,12 +180,7 @@
 * 2.5.9 Annotations can be flagged as spam (too much report can cause annotation to be removed).
 
 ## 2.6 Accessibility
-* 2.6.1 The system shall be accessible on Android and web platforms.
-* 2.6.2 The web platform shall be responsive to screen sizes with various sizes.
-* 2.6.3 The system shall have different kinds of themes such as night, day and color-blindness themes.
-
-## 2.7 Version
-* 2.7.1 The application should be support XX(will be updated) or higher Android version.
-
-## 2.8 Localization
-* 2.8.1 The system will be accessible by native Turkish and English users.
+* 2.6.1 The system will be accessible by native Turkish and English users.
+* 2.6.2 The system shall be accessible on Android version 6.0 and higher and web platforms.
+* 2.6.3 The web platform shall be responsive to screen sizes with various sizes.
+* 2.6.4 The system shall have different kinds of themes such as night, day and color-blindness themes.
