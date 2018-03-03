@@ -1,1 +1,1 @@
-* [Web Mockup](https://github.com/bounswe/bounswe2018group6/wiki/Web Mockup) 
+* [Web Mockup](https://github.com/bounswe/bounswe2018group6/Mockups/Web Mockup) 
