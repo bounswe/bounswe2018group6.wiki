@@ -1,1 +1,1 @@
-I'am a computer engineering student at Boğaziçi University. 
+I am a computer engineering student at Boğaziçi University. 
