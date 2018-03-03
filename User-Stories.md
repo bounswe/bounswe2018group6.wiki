@@ -1,4 +1,4 @@
-# Event Creator
+# 1 - Event Creator
 
 ## Persona
 
@@ -17,7 +17,7 @@
 * I want to answer people's questions about my events.
 * I want to find people like myself and benefit from their experiences.
 
-# Event Attendee
+# 2 - Event Attendee
 
 ## Persona
 
@@ -41,7 +41,7 @@ As an **art enthusiast**, I want to **see upcoming cultural events and find peop
 * I want to interact with people that have interests similar to mine.
 * I want to share my experience after I attended to an event.
 
-# Ticket Sales Company & Agency
+# 3 - Ticket Sales Company & Agency
 
 ## Persona
 
