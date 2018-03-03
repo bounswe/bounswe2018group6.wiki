@@ -3,6 +3,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group6/wiki/Communication-Plan)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group6/wiki/Requirements-Analysis)
 * [Project Plan](https://github.com/bounswe/bounswe2018group6/wiki/Project-Plan)
+* [Mockups](https://github.com/bounswe/bounswe2018group6/wiki/Mockups) 
 
 # Meeting Notes
 * [Meeting #1: 8.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
