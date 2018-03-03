@@ -21,10 +21,10 @@ As an **art enthusiast**, I want to **see upcoming cultural events and find peop
 
 ## Acceptance Criteria
 
-I want to discover new events based on my cultural taste and location.
-I want to see all details of upcoming events.
-I want to interact with people that have interests similar to mine.
-I want to share my experience after I attended to an event.
+I want to discover new events based on my cultural taste and location.  
+I want to see all details of upcoming events.  
+I want to interact with people that have interests similar to mine.  
+I want to share my experience after I attended to an event.  
 
 # Ticket Sales Company & Agency
 
@@ -41,7 +41,7 @@ As an **event coordinator in a ticket sales company**, I want to **get in touch 
 
 ## Acceptance Criteria
 
-I want to publish events by categorizing them with respect to their contents.
-I want to contact with people if something unpleasent happened to them before or during our events.
-I want to see attendees' comments and feedbacks after the events.
-I want to get statistics for the events I published similar to Facebook ad experience.
+I want to publish events by categorizing them with respect to their contents.  
+I want to contact with people if something unpleasent happened to them before or during our events.  
+I want to see attendees' comments and feedbacks after the events.  
+I want to get statistics for the events I published similar to Facebook ad experience.  
