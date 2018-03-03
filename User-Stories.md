@@ -1,6 +1,21 @@
 # Event Creator
 
-TODO
+## Persona
+
+* Nicholas, 26 years old
+* Lives in Cihangir, Istanbul
+* Local sculpturer
+* Joins small exhibitions and presents his work
+* Willing to sell sculptures he made
+
+## Story
+* As an **artist**, I want to **create events for my exhibitions and publish them**, so that **I can attract more people to visit my exhibitions and become more popular in art community**.
+
+## Acceptance Criteria
+
+I want to create events for my exhibitions.  
+I want to answer people's questions about my events.  
+I want to find people like myself and benefit from their experiences.  
 
 # Event Attendee
 
