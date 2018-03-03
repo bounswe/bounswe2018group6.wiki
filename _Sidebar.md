@@ -3,6 +3,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group6/wiki/Communication-Plan)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group6/wiki/Requirements-Analysis)
 * [Project Plan](https://github.com/bounswe/bounswe2018group6/raw/master/wiki_assets/Cultidate_ProjectPlan.pdf)
+* [User Stories](https://github.com/bounswe/bounswe2018group6/wiki/User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2018group6/wiki/Mockups) 
 
 # Meeting Notes
