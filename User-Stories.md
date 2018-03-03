@@ -4,6 +4,8 @@ TODO
 
 # Event Attendee
 
+![](https://www.shutterstock.com/image-photo/close-womens-hands-holding-cell-telephone-608770640)
+
 ## Persona
 
 * Pınar, 22 years old
