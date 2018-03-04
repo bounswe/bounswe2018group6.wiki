@@ -1,4 +1,4 @@
-# Web Mockup 
+# Web Mock-up 
 
  ![signup](https://user-images.githubusercontent.com/36155559/36939403-8e7ced12-1f41-11e8-81b3-c6efd9ba9e40.jpeg)
 
@@ -19,3 +19,5 @@
  ![eventpage](https://user-images.githubusercontent.com/36155559/36949476-ff0d8452-1ff9-11e8-8adf-ca0827f216d5.png)
 
  ![guest user page](https://user-images.githubusercontent.com/36155559/36939418-b3d9b810-1f41-11e8-953e-c2e9c8b5725f.png)
+
+# Android Device Mock-up
