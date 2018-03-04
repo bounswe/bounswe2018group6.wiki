@@ -32,7 +32,7 @@
 * Next week, [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık) will be the group leader.
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç), [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel), [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) are responsible for user stories.
 * [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman) will design Android mock-ups.
-* Details could not be talked in face to face meeting will be discussed in Skype. (eg. web mock-ups and scenarios)
+* Details could not be talked in face to face meeting will be discussed in [Skype](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%234.2:-28.02.2018-(Skype)). (eg. web mock-ups and scenarios)
 * New weekly meeting time is decided as Monday, 15:00 - 17:00
 
 # Tasks
