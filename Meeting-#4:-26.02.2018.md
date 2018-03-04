@@ -37,5 +37,5 @@
 # Tasks
 | Person | Task | Deadline |
 |:------:|:----:|:--------:|
-| Abdurrahman Dilmaç, Atıf Emre Yüksel, Mert Aközcan] | Homework 4 / Part A | Wednesday Feb 28, 2018 @21:00 |
+| Abdurrahman Dilmaç, Atıf Emre Yüksel, Mert Aközcan | Homework 4 / Part A | Wednesday Feb 28, 2018 @21:00 |
 | Fatih Maltayman | Android Mock-ups| Wednesday Feb 28, 2018 @21:00 |
