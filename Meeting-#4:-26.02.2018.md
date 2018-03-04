@@ -36,5 +36,5 @@
 
 # Tasks
 | Person | Task | Deadline |
-| [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç), [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel), [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) | Homework 4 / Part A | Wednesday Feb 28, 2018 @21:00|
-|[Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman) | Android Mock-ups| Wednesday Feb 28, 2018 @21:00|
+| Abdurrahman Dilmaç, Atıf Emre Yüksel, Mert Aközcan] | Homework 4 / Part A | Wednesday Feb 28, 2018 @21:00 |
+| Fatih Maltayman | Android Mock-ups| Wednesday Feb 28, 2018 @21:00 |
