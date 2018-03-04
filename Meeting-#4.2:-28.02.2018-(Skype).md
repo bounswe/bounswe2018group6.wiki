@@ -25,7 +25,7 @@
  * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) created Persona 2(Nicholas).
  * The team created Persona 3(Cihan).
 
-#Tasks
+# Tasks
 
 | Person | Task | Deadline |
 |:------:|:----:|:--------:|
