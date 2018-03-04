@@ -5,6 +5,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2018group6/raw/master/wiki_assets/Cultidate_ProjectPlan.pdf)
 * [User Stories](https://github.com/bounswe/bounswe2018group6/wiki/User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2018group6/wiki/Mockups) 
+* [User Scenarios](https://github.com/bounswe/bounswe2018group6/wiki/User-Scenarios)
 
 # Meeting Notes
 * [Meeting #1: 8.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
