@@ -11,6 +11,7 @@
 * [Meeting #2: 13.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%232:-13.02.2018)
 * [Customer Meeting #1: 15.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Customer-Meeting-%231:-15.02.2018)
 * [Meeting #3: 19.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%233:-19.02.2018)
+* [Meeting #4: 26.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%234:-26.02.2018)
 
 # Team Members
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
