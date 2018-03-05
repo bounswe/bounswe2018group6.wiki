@@ -13,6 +13,7 @@ We will be sharing the birth of our project stage by stage on this Wiki.
   * [Meeting#3.2: 21.02.2018 (Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting%233.2:-21.02.2018-(Skype))
 * [Meeting #4: 26.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%234:-26.02.2018)
   * [Meeting#4.2: 28.02.2018 (Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%234.2:-28.02.2018-(Skype)) 
+* [Meeting #5: 05.03.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%235:-05.03.2018)
 
 # Team Members
 ![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/team_photo_1.jpg?raw=true)
