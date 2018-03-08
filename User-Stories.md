@@ -14,9 +14,9 @@
 
 ## Acceptance Criteria
 
-* I want to create events for my exhibitions.
-* I want to answer people's questions about my events.
-* I want to find people like myself and benefit from their experiences.
+* I want to create events for my exhibitions. (1.1.1.4.1) (1.2.1.1)
+* I want to answer people's questions about my events. (1.1.1.4.4)
+* I want to find people like myself and benefit from their experiences. (1.1.1.5.1)
 
 # 2. Event Attendee
 
@@ -38,10 +38,10 @@ As an **art enthusiast**, I want to **see upcoming cultural events and find peop
 
 ## Acceptance Criteria
 
-* I want to discover new events based on my cultural taste and location.
-* I want to see all details of upcoming events.
-* I want to interact with people that have interests similar to mine.
-* I want to share my experience after I attended to an event.
+* I want to discover new events based on my cultural taste and location. (1.1.1.7.1)
+* I want to see all details of upcoming events. (1.2.1.4)
+* I want to interact with people that have interests similar to mine. (1.1.1.5.1)
+* I want to share my experience after I attended to an event. (1.2.2.1)
 
 # 3. Ticket Sales Company & Agency
 
@@ -59,7 +59,7 @@ As an **event coordinator in a ticket sales company**, I want to **get in touch 
 
 ## Acceptance Criteria
 
-* I want to publish events by categorizing them with respect to their contents.
-* I want to contact with people if something unpleasent happened to them before or during our events.
-* I want to see attendees' comments and feedbacks after the events.
-* I want to get statistics for the events I published similar to Facebook ad experience.
+* I want to publish events by categorizing them with respect to their contents. (1.2.1.4)
+* I want to contact with people if something unpleasant happened to them before or during our events.(1.1.1.4.4)(1.1.1.5.1)
+* I want to see attendees' comments and feedbacks after the events. (1.1.1.4.4)
+* I want to get statistics for the events I published similar to Facebook ad experience. (1.2.7)
