@@ -49,4 +49,4 @@
 | Erkam Ağralı | Add predecessor values to project plan | Thu March 8, 2018 @22.00 |
 | Atıf Yüksel | Give IDs such as {1.1, 5.2} instead of {40, 60}. | Thu March 8, 2018 @22.00 | 
 | Mert Aközcan | Insert fixed mockups to the user scenario | Thu March 8, 2018 @22.00 | 
-| Fatih Maytalman, Atıf Yüksel, Zeynep Işık, Erkam Ağralı, Ömer Kırbıyık | Create a separate file that includes the resources and man/hour information | Sat March 10, 2018 @22.00 | 
+| Atıf Yüksel| Create a separate file that includes the resources and man/hour information | Sat March 10, 2018 @22.00 | 
