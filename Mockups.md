@@ -1,6 +1,5 @@
 # Web Mock-up 
-
-*Sign Up 
+ 
  ![signup](https://user-images.githubusercontent.com/36155559/36939403-8e7ced12-1f41-11e8-81b3-c6efd9ba9e40.jpeg)
 
  ![login](https://user-images.githubusercontent.com/36155559/36939405-9476169e-1f41-11e8-91a7-ff98e31ab72b.png)
