@@ -6,7 +6,7 @@
 ## Attendees
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
-* [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
+* [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
 * [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
 * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
@@ -31,7 +31,7 @@
 * Each week one person will manage the group as a group leader. He/She will check the deadlines, manage the meetings and document the meeting notes. This week, [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) is the group leader.
 * Next week, [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık) will be the group leader.
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç), [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel), [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) are responsible for user stories.
-* [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman) will design Android mock-ups.
+* [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman) will design Android mock-ups.
 * Details could not be talked in face to face meeting will be discussed in [Skype](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%234.2:-28.02.2018-(Skype)). (eg. web mock-ups and scenarios)
 * New weekly meeting time is decided as Monday, 15:00 - 17:00
 
@@ -39,4 +39,4 @@
 | Person | Task | Deadline |
 |:------:|:----:|:--------:|
 | Abdurrahman Dilmaç, Atıf Emre Yüksel, Mert Aközcan | Homework 4 / Part A | Wednesday Feb 28, 2018 @21:00 |
-| Fatih Maltayman | Android Mock-ups| Wednesday Feb 28, 2018 @21:00 |
+| Fatih Maytalman | Android Mock-ups| Wednesday Feb 28, 2018 @21:00 |

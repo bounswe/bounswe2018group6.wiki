@@ -7,7 +7,7 @@
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
-* [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
+* [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
 * [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
 * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
@@ -33,7 +33,7 @@
 
 * The team agreed on new Meeting Note template, hence the issue was closed.
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel) will be editing all meeting notes according to new template.
-* [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman) and [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) will set a standard for issues.
+* [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman) and [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) will set a standard for issues.
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) will edit template tags.
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will write Meeting#3 Report.
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) will integrate GitHub and Slack.
@@ -47,6 +47,6 @@
 |[Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)|Integrate GitHub and Slack|Monday<br>Feb 19, 2018 @23:59|
 |[Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)|Write Meeting#3 Report|Tuesday<br>Feb 20, 2018 @23:59|
 |[Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)| Edit all previous meeting notes according to new template. | Tuesday<br>Feb 20, 2018 @23:59 |
-|[Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman) and [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)| Design an issue template | Tuesday<br>Feb 20, 2018 @23:59 |
+|[Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman) and [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)| Design an issue template | Tuesday<br>Feb 20, 2018 @23:59 |
 |Everyone|Read the homework#3 and prepare for Skype meeting|Wednesday<br>Feb 21, 2018 @21:00|
 |[Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı)| Design template tags |Thursday<br>Feb 22, 2018 @23:59|

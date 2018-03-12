@@ -12,7 +12,7 @@
   1. [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-A%C4%9Fral%C4%B1)
   2. [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel)
   3. [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/%C3%96mer-K%C4%B1rb%C4%B1y%C4%B1k)
-  4. [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
+  4. [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
   5. [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Ak%C3%B6zcan)
   6. [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-I%C5%9F%C4%B1k)
   7. [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)

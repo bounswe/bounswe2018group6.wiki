@@ -10,7 +10,7 @@
  * [Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-Özden)
  * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
  * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı)
- * [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
+ * [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
  * [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
  * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
  * [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
@@ -33,7 +33,7 @@
 
     + Non-functional Requirements Analysis Group:
         - [Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-Özden)
-        - [Fatih Maltayman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maltayman)
+        - [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
         - [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
         - [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
         - [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
