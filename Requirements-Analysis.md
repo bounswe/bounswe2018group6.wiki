@@ -2,8 +2,6 @@
 
 **Admin:** A person who is responsible for the sustainability of the system.
 
-**Admin panel:** The interface for admin owing to interact with the system easily.
-
 **Annotation:** Explanatory content attached to an event compatible with W3C standards.
 
 **Comment:** The response of users about activities of the other users or their profile, which can be voted by the others. 
