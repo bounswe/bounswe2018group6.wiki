@@ -1,5 +1,5 @@
 # Details
-* **Date:** Monday March 20, 2018
+* **Date:** Monday March 19, 2018
 * **Time:** 15:00 - 16:30
 * **Location:** Boğaziçi University, North Campus, Computer Engineering Building, Student Lounge
 
@@ -32,6 +32,6 @@
 # Tasks
 | Person | Task | Deadline |
 |:------:|:----:|:--------:|
-| Mert | Complete Class Diagram according to instructor's feedback. | Tuesday<br>Mar 14, 2018 @22:59|
-| Atıf, Erkam, Ömer  | Complete Use Cases & Use Case Diagram.  | Friday<br>Mar 14, 2018 @19:00|
-| Abdurrahman, Hilal, Zeynep, Fatih | Complete Sequence Diagrams and make corrections. | Friday<br>Mar 17, 2018 @22:59|
+| Mert | Complete Class Diagram according to instructor's feedback. | Tuesday<br>Mar 20, 2018 @22:59|
+| Atıf, Erkam, Ömer  | Complete Use Cases & Use Case Diagram.  | Friday<br>Mar 23, 2018 @19:00|
+| Abdurrahman, Hilal, Zeynep, Fatih | Complete Sequence Diagrams and make corrections. | Friday<br>Mar 23 , 2018 @22:59|
