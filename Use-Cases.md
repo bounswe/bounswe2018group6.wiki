@@ -24,7 +24,7 @@
 
 * Actor will become a registered user and will be able to log in to the system.
 
-# Use Case 2: Creating an Event
+# Use Case 2: Create an Event
 
 **Actor(s):** Registered User
 
