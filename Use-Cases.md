@@ -44,7 +44,7 @@
 
 # Use Case 3: Search
 
-**Actor(s):** Unregistered User and Unregistered User
+**Actor(s):** Registered User and Unregistered User
 
 **Precondition(s):** Actor shall use the application either in their browser or mobile device.
 
