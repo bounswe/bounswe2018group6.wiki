@@ -6,6 +6,7 @@
 * [User Stories](https://github.com/bounswe/bounswe2018group6/wiki/User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2018group6/wiki/Mockups) 
 * [User Scenarios](https://github.com/bounswe/bounswe2018group6/wiki/User-Scenarios)
+* [Class Diagram](https://github.com/bounswe/bounswe2018group6/wiki/Class-Diagram)
 * [Use Cases](https://github.com/bounswe/bounswe2018group6/wiki/Use-Cases)
 
 # Meeting Notes
