@@ -17,7 +17,7 @@
 * Actor clicks the registration button.
 * Actor selects the "Sign Up with Facebook" option.
 * Actor selects a password.
-* Actor confirms their cultidate account with their Facebook account.
+* Actor confirms their cultidate account using their Facebook account.
 * An account is created for the user in the system.
 
 **Postconditions:**
