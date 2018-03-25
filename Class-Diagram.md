@@ -1,1 +1,1 @@
-TODO
+![](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/class_diagram.png)
