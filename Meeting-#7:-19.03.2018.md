@@ -28,6 +28,7 @@
 * Fatih, Abdurrahman, Zeynep are going to complete Sequence Diagram until friday.
 * Ömer, Erkam, Atıf and Mert are going to complete Use Case Diagram/Use Cases.
 * We're going to hold Skype meeting on Saturday time will be decided according to poll. (https://doodle.com/poll/ik4y8g7qph5f3pts)
+* Next week, [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman) will be the group leader.
 
 # Tasks
 | Person | Task | Deadline |
