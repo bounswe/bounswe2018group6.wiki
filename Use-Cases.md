@@ -1,6 +1,6 @@
 # Use Case 1: Registration
 
-**Actor(s):** Unregistered User
+**Actor(s):** Guest User
 
 **Precondition(s):** Actor shall open the webpage or the mobile application.
 
@@ -86,7 +86,7 @@
 
 # Use Case 6: Mark Attendance Status for an Event
 
-**Actor(s):** Registered User
+**Actor(s):** User
 
 **Precondition(s):** Actor shall be logged in.
 
