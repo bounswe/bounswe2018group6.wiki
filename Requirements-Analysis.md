@@ -88,7 +88,7 @@
   * **1.1.1.8.1** Users should be able to get notifications such as friends requests, event invites, private messages from other users, event changes.
 
 * #### **1.1.1.9** Blocking
-  * **1.1.1.9.1** Users should be able to block certain events and users.
+  * **1.1.1.9.1** Users should be able to block certain users.
   * **1.1.1.9.2** A blocked user by another user shall not be able to see each other's profile and items.
 
 
