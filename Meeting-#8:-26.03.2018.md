@@ -36,7 +36,7 @@
 |:------:|:----:|:--------:|
 | [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente) | Facebook Sign-in, Comment Event | Saturday<br>Mar 31, 2018 @19:59|
 | [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) | Register with e-mail, Login | Saturday<br>Mar 31, 2018 @19:59|
-| [[Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) | Delete Event, Attend-Follow Event | Saturday<br>Mar 31, 2018 @19:59|
+| [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) | Delete Event, Attend-Follow Event | Saturday<br>Mar 31, 2018 @19:59|
 | [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel) | Forgot Password, Change Password | Saturday<br>Mar 31, 2018 @19:59|
 | [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_ | Create Event , Edit Event | Saturday<br>Mar 31, 2018 @19:59|
 | [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık) | Follow User, Block User | Saturday<br>Mar 31, 2018 @19:59|
