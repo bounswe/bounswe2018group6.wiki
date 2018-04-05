@@ -35,6 +35,7 @@
 # Researches
 * [Git Research](https://github.com/bounswe/bounswe2018group6/wiki/Git-Research)
 * [Favorite Repositories](https://github.com/bounswe/bounswe2018group6/wiki/Favorite-Repositories)
+* [Working with Django](https://github.com/bounswe/bounswe2018group6/wiki/Working-with-Django)
 
 # Templates
 * [Meeting Note Template](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template) ([Example](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-Notes-Template-Example))
