@@ -21,3 +21,6 @@ For Linux, Mac OS: `source envname/bin/activate` where envname is your virtualen
 For Windows: `.\envname\Scripts\activate`
 
 Navigate to the folder that contains manage.py file. Now you can run Django development server: `python manage.py runserver 8000` where 8000 is port number. You can view the result by typing `localhost:8000` to a browser.
+
+# Deploying Django
+Make sure that you've checked here: https://docs.djangoproject.com/en/2.0/howto/deployment/checklist/
