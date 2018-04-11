@@ -24,7 +24,7 @@ We will be sharing the birth of our project stage by stage on this Wiki.
 ![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/team_photo_1.jpg?raw=true)
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
-* [Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-%C3%96zden)
+* ~~[Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-%C3%96zden)~~
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
 * [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
 * [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
