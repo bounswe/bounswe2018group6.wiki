@@ -25,7 +25,7 @@
 # Decisions Taken
 * The application is divided to 4 parts and each member must contribute to it.
 * All group members are going to complete their own parts assigned in the meeting until Thursday 12 April, 2018.
-* Next week, [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-I%C5%9F%C4%B1k) will be the group leader.
+* Next week, [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) will be the group leader.
 
 # Tasks
 | Person | Task | Deadline |
