@@ -11,15 +11,15 @@ ___
 - Gathers trends information by place. Use WOEID (Where On Earth ID).
 
 #### Input: 
-- woeid: [Woeid for places can be found in this list.](http://www.woeidlookup.com/)
+- woeid: [Woeid numbers for places can be found in this list.](http://www.woeidlookup.com/)
 
 #### Output:
 - Trends for given place
 
 
-Web interface for API call: http://206.189.12.235/trends-by-place/<woeid>
+Web interface for API call: http://206.189.12.235/trends-by-place/woeid
 
-API call: http://206.189.12.235/api/trends-by-place/<woeid>
+API call: http://206.189.12.235/api/trends-by-place/woeid
 
 
 ## Find Users(Ömer Kırbıyık)
@@ -32,12 +32,12 @@ API call: http://206.189.12.235/api/trends-by-place/<woeid>
 - search-name: A search query to find users relevant to it. For instance, 'mark'.
 
 #### Output:
-- 5 tweets which consists of last tweet of 5 accounts.
+- 5 tweets which consist of last tweet of 5 accounts.
 
 
-Web interface for API call: http://206.189.12.235/find_users/<search-name>
+Web interface for API call: http://206.189.12.235/find_users/search-name
 
-API call: http://206.189.12.235/api/find_users/<search-name>
+API call: http://206.189.12.235/api/find_users/search-name
 
 
 
