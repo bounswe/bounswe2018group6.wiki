@@ -2,7 +2,7 @@ We've created a little application to have acquaintance with API's. In this case
 Server can be reached from:
 
 
-[http://206.189.12.235/](http://206.189.12.235/)
+[**http://206.189.12.235/**](http://206.189.12.235/)
 ___
 
 
@@ -19,8 +19,11 @@ ___
 
 **Web interface:** `http://206.189.12.235/trends-by-place/woeid`
 
+**Example Web interface call:** http://206.189.12.235/trends-by-place/1
+
 **API call:** `http://206.189.12.235/api/trends-by-place/woeid`
 
+**Example API call:** http://206.189.12.235/api/trends-by-place/1
 
 ## Find Users (by [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık))
 #### Description
@@ -37,7 +40,10 @@ ___
 
 **Web interface:** `http://206.189.12.235/find_users/search-name`
 
+**Example Web interface:** http://206.189.12.235/find_users/uskudarli
+
 **API call:** `http://206.189.12.235/api/find_users/search-name`
 
+**Example API call:** http://206.189.12.235/api/find_users/uskudarli
 
 
