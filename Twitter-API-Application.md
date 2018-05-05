@@ -25,6 +25,8 @@ ___
 
 **Example API call:** http://206.189.12.235/api/trends-by-place/1
 
+___
+
 ## Find Users (by [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık))
 #### Description
 - Based on your search query it founds most relevant 5 accounts for that search. 
