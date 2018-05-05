@@ -6,38 +6,38 @@ Server can be reached from:
 ___
 
 
-## Trends by Location(Abdurrahman Dilmaç)
+## Trends by Location (by [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç))
 #### Description
-- Gathers trends information by place. Use WOEID (Where On Earth ID).
+- Gathers trends information by place. Use WOEID (Where On Earth ID)
 
 #### Input: 
-- woeid: [Woeid numbers for places can be found in this list.](http://www.woeidlookup.com/)
+- **woeid**: Woeid numbers for places can be found [in this list](http://www.woeidlookup.com/).
 
 #### Output:
-- Trends for given place
+- Trends for given place.
 
 
-Web interface for API call: http://206.189.12.235/trends-by-place/woeid
+**Web interface:** `http://206.189.12.235/trends-by-place/woeid`
 
-API call: http://206.189.12.235/api/trends-by-place/woeid
+**API call:** `http://206.189.12.235/api/trends-by-place/woeid`
 
 
-## Find Users(Ömer Kırbıyık)
+## Find Users (by [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık))
 #### Description
 - Based on your search query it founds most relevant 5 accounts for that search. 
 - Then it fetches very last tweet of that 5 accounts.
 - Displays them together.
 
 #### Input: 
-- search-name: A search query to find users relevant to it. For instance, 'mark'.
+- **search-name**: A search query to find users relevant to it. For instance, 'mark'.
 
 #### Output:
 - 5 tweets which consist of last tweet of 5 accounts.
 
 
-Web interface for API call: http://206.189.12.235/find_users/search-name
+**Web interface:** `http://206.189.12.235/find_users/search-name`
 
-API call: http://206.189.12.235/api/find_users/search-name
+**API call:** `http://206.189.12.235/api/find_users/search-name`
 
 
 
