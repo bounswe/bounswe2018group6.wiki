@@ -1,4 +1,4 @@
-We've created a little application to have acquaintance with API's. In this case, Twitter was our target and we made several tiny apps to demonstrate our work.
+We've created a small application to have acquaintance with API's. In this case, Twitter was our target and we made several tiny apps to demonstrate our work.
 Server can be reached from:
 
 
