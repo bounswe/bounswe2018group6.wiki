@@ -93,6 +93,9 @@ ___
 
 **Example API call:** http://206.189.12.235/api/followings/uskudarli?count=10
 
+___
+
+
 ## Recent Favorites (by [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman))
 #### Description
 - Finds user's recent favorited tweets Twitter and finds the retweet number of the tweet
