@@ -42,11 +42,11 @@ ___
 
 **Web interface:** `http://206.189.12.235/find_users/search-name`
 
-**Example Web interface:** http://206.189.12.235/find_users/uskudarli
+**Example Web interface:** http://206.189.12.235/find_users/jack
 
 **API call:** `http://206.189.12.235/api/find_users/search-name`
 
-**Example API call:** http://206.189.12.235/api/find_users/uskudarli
+**Example API call:** http://206.189.12.235/api/find_users/jack
 
 ___
 
