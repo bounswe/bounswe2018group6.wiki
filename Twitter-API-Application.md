@@ -93,7 +93,7 @@ ___
 
 **Example API call:** http://206.189.12.235/api/followings/uskudarli?count=10
 
-## Finding Popular Tweets Favorited By User (by [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman))
+## Recent Favorites (by [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman))
 #### Description
 - Finds user's recent favorited tweets Twitter and finds the retweet number of the tweet
 - Gives average number of retweets of the favorited tweets of the user 
