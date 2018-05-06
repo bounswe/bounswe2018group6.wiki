@@ -48,4 +48,25 @@ ___
 
 **Example API call:** http://206.189.12.235/api/find_users/uskudarli
 
+___
 
+## Retweet (by [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/At%C4%B1f-Emre-Y%C3%BCksel))
+#### Description
+- Retweet the last tweet of the user whose username is specified in link.
+- If there is no user with specified username, return a response including the information about wrong input.
+- If the last tweet is retweeted before, return a response about that this tweet cannot be retweeted more than once.
+
+#### Input: 
+- **username**: A username string to retweet its last tweet. For example, 'ylecun'.
+
+#### Output:
+- Retweet of the last tweet of user.
+
+
+**Web interface:** `http://206.189.12.235/retweet/username`
+
+**Example Web interface:** http://206.189.12.235/retweet/ylecun
+
+**API call:** `http://206.189.12.235/api/retweet/username`
+
+**Example API call:** http://206.189.12.235/api/retweet/ylecun
