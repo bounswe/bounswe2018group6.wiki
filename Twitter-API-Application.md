@@ -92,3 +92,23 @@ ___
 **API call:** `http://206.189.12.235/api/followings/screen_name?count=20`
 
 **Example API call:** http://206.189.12.235/api/followings/uskudarli?count=10
+
+## Finding Popular Tweets Favorited By User (by [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman))
+#### Description
+- Finds user's recent favorited tweets Twitter and finds the retweet number of the tweet
+- Gives average number of retweets of the favorited tweets of the user 
+
+#### Input: 
+- **screen_name**: username of user whose followings list will be found
+- **count**: (_optional_) number of users wanted to be returned in the result list (default = 20)
+
+#### Output:
+- List of users that the given user is following
+
+**Web interface:** `http://206.189.12.235/recent_favorites/screen_name?count=20`
+
+**Example Web interface:** http://206.189.12.235/recent_favorites/uskudarli?count=20
+
+**API call:** `http://206.189.12.235/api/recent_favorites/screen_name?count=20`
+
+**Example API call:** http://206.189.12.235/api/recent_favorites/uskudarli?count=10
