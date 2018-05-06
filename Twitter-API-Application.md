@@ -70,3 +70,25 @@ ___
 **API call:** `http://206.189.12.235/api/retweet/username`
 
 **Example API call:** http://206.189.12.235/api/retweet/ylecun
+
+___
+
+## Find Followings List of a User (by [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan))
+#### Description
+- Finds users that the given user is following on Twitter
+- Lists these found users
+
+#### Input: 
+- **screen_name**: username of user whose followings list will be found
+- **count**: (_optional_) number of users wanted to be returned in the result list (default = 20)
+
+#### Output:
+- List of users that the given user is following
+
+**Web interface:** `http://206.189.12.235/followings/screen_name?count=20`
+
+**Example Web interface:** http://206.189.12.235/followings/uskudarli?count=10
+
+**API call:** `http://206.189.12.235/api/followings/screen_name?count=20`
+
+**Example API call:** http://206.189.12.235/api/followings/uskudarli?count=10
