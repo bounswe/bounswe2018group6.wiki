@@ -130,7 +130,7 @@ ___
 #### Output:
 - List of 10 followers of the input user
 
-**Web interface:** `http://206.189.12.235/find_followers/screen_name
+**Web interface:** `http://206.189.12.235/find_followers/screen_name`
 
 **Example Web interface:** http://206.189.12.235/find_followers/uskudarli 
 
