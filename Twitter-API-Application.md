@@ -115,3 +115,25 @@ ___
 **API call:** `http://206.189.12.235/api/recent_favorites/screen_name?count=20`
 
 **Example API call:** http://206.189.12.235/api/recent_favorites/uskudarli?count=10
+
+
+___
+
+
+## Followers (by [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık))
+#### Description
+- Finds input user's 10 followers
+
+#### Input: 
+- **screen_name**: username of user who is followed
+
+#### Output:
+- List of 10 followers of the input user
+
+**Web interface:** `http://206.189.12.235/find_followers/screen_name
+
+**Example Web interface:** http://206.189.12.235/find_followers/uskudarli 
+
+**API call:** `http://206.189.12.235/api/find_followers/screen_name`
+
+**Example API call:** http://206.189.12.235/api/find_followers/uskudarli
