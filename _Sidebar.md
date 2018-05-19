@@ -24,6 +24,7 @@
 * [Meeting #9: 02.04.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%239:-02.04.2018)
 * [Meeting #10: 09.04.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2310:-09.04.2018)
 * [Meeting #11: 06.05.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2311:-04.05.2018-(Skype))
+* [Meeting #12: 19.05.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2312:-19.05.2018-(Skype))
 
 # Team Members
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
