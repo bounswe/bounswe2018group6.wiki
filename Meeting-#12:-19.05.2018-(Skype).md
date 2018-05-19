@@ -16,8 +16,7 @@
  * Task sharing to create milestone reports.
 
 # Discussions
- * Task sharing to create milestone reports by spliting up small teams.
- * Deadline for the tasks.
+ * We shared the tasks to create milestone reports by spliting up small teams.
  * We discussed whether we should make another skype meeting to review homework.
  * We all decided that deadline is Sunday evening and skype meeting will be on this day.
 
