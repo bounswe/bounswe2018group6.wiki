@@ -8,5 +8,5 @@ In brief, I love researching, learning and developing. Here is my contact inform
 
 * mail-hangouts: anilseyrek@gmail.com
 * Skype: anilseyrek@hotmail.com
-* website: anilseyrek.com[http://anilseyrek.com]
-* GitHub: anilseyrek[https://github.com/anilseyrek]
+* website: [anilseyrek.com](http://anilseyrek.com/)
+* GitHub: [anilseyrek](https://github.com/anilseyrek)
