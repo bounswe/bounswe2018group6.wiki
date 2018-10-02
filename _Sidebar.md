@@ -35,7 +35,7 @@
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
 * [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
 * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
-* [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Anıl-Seyrek)
+* [Anıl Seyrek](https://github.com/bounswe/bounswe2018group6/wiki/Anıl-Seyrek)
 
 # Researches
 * [Git Research](https://github.com/bounswe/bounswe2018group6/wiki/Git-Research)
