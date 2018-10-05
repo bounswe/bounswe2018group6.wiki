@@ -19,3 +19,6 @@ Below are user scenarios for given [User Stories](https://github.com/bounswe/bou
 
 ## Personal Message
 ![Usher](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/annot2-min.png)
+
+## Location
+![Levent-Location](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/annot3-location.jpg)
