@@ -63,3 +63,23 @@ As an **event coordinator in a ticket sales company**, I want to **get in touch 
 * I want to contact with people if something unpleasant happened to them before or during our events.(1.1.1.4.4)(1.1.1.5.1)
 * I want to see attendees' comments and feedbacks after the events. (1.1.1.4.4)
 * I want to get statistics for the events I published similar to Facebook ad experience. (1.2.7)
+
+# 3. Event Editor
+
+## Persona
+### ID: 3
+
+* Levent, Opera Artist
+* Responsible for event details
+* Specializes in art history
+
+## Story
+
+As an **opera artist**, I want to **add details to events as annotations**, so that **I can help people to learn more about art history and get interested in opera.**.
+
+## Acceptance Criteria
+
+* I want to add image details as annotations in event pages. (1.2.4.4)
+* I want to add artist details of events.(1.2.4.1)
+* I want to search events with semantic tags so that I can reach artist-based event results. (1.1.1.7.1)(1.2.5.1)
+* I want to add location details of events. (1.2.4.2)
