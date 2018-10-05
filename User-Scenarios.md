@@ -16,3 +16,6 @@ Below are user scenarios for given [User Stories](https://github.com/bounswe/bou
 
 ## Event Editor:
 ![Levent](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/persona-levent.png)
+
+## Personal Message
+![Usher](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/annot2-min.png)
