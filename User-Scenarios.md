@@ -12,3 +12,7 @@ Below are user scenarios for given [User Stories](https://github.com/bounswe/bou
 
 ## Ticket Sales Company & Agency
 ![Cihan](/bounswe/bounswe2018group6/blob/master/wiki_assets/persona-cihan.png?raw=true)
+
+
+## Event Editor:
+![Levent](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/persona-levent.png)
