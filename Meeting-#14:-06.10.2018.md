@@ -1,6 +1,6 @@
 # Details
 * **Date:** Saturday, October 6, 2018
-* **Time:** 12:30 - %TODO
+* **Time:** 12:30 - 18:00
 * **Location:** Boğaziçi University, North Campus, Computer Engineering Building, Student Lounge
 
 ## Attendees
