@@ -2,7 +2,7 @@
 * [Cultural Activities Project](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group6/wiki/Communication-Plan)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group6/wiki/Requirements-Analysis)
-* [Project Plan](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/Cultidate_project_plan.pdf)
+* [Project Plan](https://github.com/bounswe/bounswe2018group6/wiki/Project-Plan)
 * [User Stories](https://github.com/bounswe/bounswe2018group6/wiki/User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2018group6/wiki/Mockups) 
 * [User Scenarios](https://github.com/bounswe/bounswe2018group6/wiki/User-Scenarios)
