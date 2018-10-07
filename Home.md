@@ -26,7 +26,7 @@ We will be sharing the birth of our project stage by stage on this Wiki.
 * [Meeting #14: 06.10.2018 - Project Design](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2314:-06.10.2018)
 
 # Team Members
-![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/team_photo_1.jpg?raw=true)
+![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/g6.jpeg?raw=true)
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
