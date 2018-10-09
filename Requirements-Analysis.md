@@ -65,14 +65,16 @@
     * **1.1.1.3.3.1** Users should be able to configure their profile visibility options.
 
 * #### **1.1.1.4** Contribution
-  * **1.1.1.4.1** Users shall be able to create items such as events and add photos and edit performing artist, location, date, price information.
+  * **1.1.1.4.1** Users shall be able to create events.
   * **1.1.1.4.2** Users shall be able to follow events.
   * **1.1.1.4.3** Users shall be able to share events.
-  * **1.1.1.4.4** Users shall be able to comment on events and other users' profile.
-  * **1.1.1.4.5** Users shall be able to mark their attendance status to the events.
+  * **1.1.1.4.4** Users shall be able to add photos to the events they created.
+  * **1.1.1.4.5** Users shall be able to edit performing artist, location, date, price information of the events they created.
+  * **1.1.1.4.6** Users shall be able to comment on events and other users' profile.
+  * **1.1.1.4.7** Users shall be able to mark their attendance status to the events by choosing will attend or maybe options.
 
 * #### **1.1.1.5** Messaging
-  * **1.1.1.5.1** Users shall be able to send private messages to other users.
+  * **1.1.1.5.1** Users shall be able to send private messages to other users unless at least one of the messaging parties is blocked by the other user.
 
 * #### **1.1.1.6** Tagging
   * **1.1.1.6.1** Users shall be able to tag their items such as creating a tag or using an existing one.
@@ -84,7 +86,8 @@
     * **1.1.1.7.1.3** They shall be able to find events by searching with relevant keywords.
 
 * #### **1.1.1.8** Notifications
-  * **1.1.1.8.1** Users should be able to get notifications such as friends requests, private messages from other users.
+  * **1.1.1.8.1** Users should be able to get notification of friends requests when other users send a request.
+  * **1.1.1.8.2** Users should be able to get notification of private message sent by other users, which can be seen in their message page.
 
 * #### **1.1.1.9** Blocking
   * **1.1.1.9.1** Users should be able to block certain users.
@@ -92,7 +95,7 @@
 
 
 ### **1.1.2** Guest User Requirements
-* **1.1.2.1** Guest users shall be able to only view events and actions done by members.
+* **1.1.2.1** Guest users shall be able to only view events and actions done by members whose profile visibility as open to everyone.
 * **1.1.2.2** Guest users shall not be able to take any other action.
 
 
