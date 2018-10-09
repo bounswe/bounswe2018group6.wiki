@@ -81,6 +81,7 @@
   * **1.1.1.7.1** Users should be able to search users and events semantically by means of the following services.
     * **1.1.1.7.1.1** They shall be able to make location-based filtering.
     * **1.1.1.7.1.2** They shall be able to make tags filtering.
+    * **1.1.1.7.1.3** They shall be able to find events by searching with relevant keywords.
 
 * #### **1.1.1.8** Notifications
   * **1.1.1.8.1** Users should be able to get notifications such as friends requests, private messages from other users.
