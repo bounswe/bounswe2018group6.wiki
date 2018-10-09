@@ -25,4 +25,4 @@
 |:------:|:----:|:--------:|
 | [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel) | Login Activity | Tuesday<br>October 16, 2018 @23:59|
 | [Mustafa Alparslan](https://github.com/bounswe/bounswe2018group6/wiki/Mustafa-Alparslan) | Password and Main Activity  | Tuesday <br>October 16, 2018 @23:59|
-| [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) | Password and Main Activity  | Tuesday <br>October 16, 2018 @23:59|
+| [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) | Register Activity  | Tuesday <br>October 16, 2018 @23:59|
