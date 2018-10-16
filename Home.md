@@ -26,14 +26,14 @@ We will be sharing the birth of our project stage by stage on this Wiki.
 * [Meeting #14: 06.10.2018 - Project Design](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2314:-06.10.2018)
 * [Meeting #15: 08.10.2018 - Android Related](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2315:-08.10.2018)
 
+
+
+
 # Team Members
 ![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/g6.jpeg?raw=true)
-* [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
-* [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
-* [Anıl Seyrek](https://github.com/bounswe/bounswe2018group6/wiki/Anıl-Seyrek)
-* [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
-* [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
-* [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
-* [Mustafa Alparslan](https://github.com/bounswe/bounswe2018group6/wiki/Mustafa-Alparslan)
-* [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
-* [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
+
+| Team | People |
+|:------:|:----:|
+| **Backend** | [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç), [Anıl Seyrek](https://github.com/bounswe/bounswe2018group6/wiki/Anıl-Seyrek), [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman), [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) |
+| **Frontend** | [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı), [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık) |
+| **Android** | [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel), [Mustafa Alparslan](https://github.com/bounswe/bounswe2018group6/wiki/Mustafa-Alparslan), [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) |
