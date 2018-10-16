@@ -4,6 +4,10 @@ This project aims to create a social platform for people who like to attend cult
 
 We will be sharing the birth of our project stage by stage on this Wiki.
 
+# Cultidate URLs
+
+Cultidate REST API can be accessed from [http://cultidate.herokuapp.com/](http://cultidate.herokuapp.com/).
+
 # Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
 * [Meeting #2](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%232:-13.02.2018)
