@@ -3,9 +3,6 @@ She wants to be an author; however, her family always say that "Firstly you shou
 
 She loves cooking, traditional meals, herbal teas! Reading! Thinking! Writing! Mentioning about herself as a stranger! :) 
 
-She is now working on an Android project for Kayseri Ulaşım A.Ş. (Supervisors are Suheyl Token and Gokhan Azizoglu)
-
-
 Proud of being from Kayseri. 
 
 Contact: z.isik.2318@gmail.com
