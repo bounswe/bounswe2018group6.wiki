@@ -29,5 +29,5 @@
 # Tasks
 | Person | Task | Deadline |
 |:------:|:----:|:--------:|
-|[Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel) and [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) | Write meeting report done before Milestone #1 presentation  | Tuesday<br>October 30, 2018 @23:59|
-| [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) | Write meeting report done after Milestone #1 presentation  | Tuesday<br>October 30, 2018 @23:59|
+|[Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel) and [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) | Write meeting report done before Milestone #1 presentation  | Wednesday<br>October 31, 2018 @23:59|
+| [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) | Write meeting report done after Milestone #1 presentation  | Wednesday<br>October 31, 2018 @23:59|
