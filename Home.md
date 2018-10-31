@@ -39,5 +39,5 @@ Cultidate REST API can be accessed from [http://cultidate.herokuapp.com/](http:/
 | Team | People |
 |:------:|:----:|
 | **Backend** | [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç), [Anıl Seyrek](https://github.com/bounswe/bounswe2018group6/wiki/Anıl-Seyrek), [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman), [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan) |
-| **Frontend** | [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı), [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık) |
-| **Android** | [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel), [Mustafa Alparslan](https://github.com/bounswe/bounswe2018group6/wiki/Mustafa-Alparslan), [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) |
+| **Frontend** | [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel), [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı), [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık) |
+| **Android** |[Mustafa Alparslan](https://github.com/bounswe/bounswe2018group6/wiki/Mustafa-Alparslan), [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık) |
