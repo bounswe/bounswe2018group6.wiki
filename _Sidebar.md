@@ -34,14 +34,14 @@
 * [Meeting #18: 29.10.2018 - Before Milestone(Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2318:-28.10.2018---Before-Milestone(Skype))
 * [Meeting #19: 30.10.2018 - After Milestone(Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2319:-30.10.2018-After-Milestone(Skype))
 # Team Members
-* [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) _(Communicator)_
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
 * [Anıl Seyrek](https://github.com/bounswe/bounswe2018group6/wiki/Anıl-Seyrek)
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
+* [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı) 
 * [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
 * [Mustafa Alparslan](https://github.com/bounswe/bounswe2018group6/wiki/Mustafa-Alparslan)
-* [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
+* [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık) _(Project Manager/Communicator)_
 * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
 
 # Researches
