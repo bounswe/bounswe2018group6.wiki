@@ -11,7 +11,8 @@
 * [Use Cases](https://github.com/bounswe/bounswe2018group6/wiki/Use-Cases)
 * [Test Cases](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/test_cases.pdf)
 * [Twitter API Application](https://github.com/bounswe/bounswe2018group6/wiki/Twitter-API-Application)
-* [Milestone Report](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/CMPE%20352%20Group%206%20Milestone%20Report.pdf)
+* [First Term Milestone Report](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/CMPE%20352%20Group%206%20Milestone%20Report.pdf)
+* [Milestone#1 Report](https://github.com/bounswe/bounswe2018group6/raw/master/wiki_assets/Milestone1%20Report.pdf)
 
 # Meeting Notes
 * [Meeting #1: 8.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
