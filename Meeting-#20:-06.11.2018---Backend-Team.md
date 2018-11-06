@@ -31,4 +31,4 @@
 * [#120: Django Admin implementation](https://github.com/bounswe/bounswe2018group6/issues/120) Project models will be registered to Django Admin system to enable frontend and android teams reach the database in a pretty way. [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç) wil be doing this.
 
 # Tasks
-One can refer issues for tasks.
+One can refer [issues](https://github.com/bounswe/bounswe2018group6/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3ABack-End) for tasks.
