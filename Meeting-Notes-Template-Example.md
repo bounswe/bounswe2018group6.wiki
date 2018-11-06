@@ -6,11 +6,10 @@
 
 ## Attendees
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
-* [Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-%C3%96zden)
+* [Anıl Seyrek](https://github.com/bounswe/bounswe2018group6/wiki/Anıl-Seyrek)
 * [Atıf Emre Yüksel](https://github.com/bounswe/bounswe2018group6/wiki/Atıf-Emre-Yüksel)
 * [Erkam Ağralı](https://github.com/bounswe/bounswe2018group6/wiki/Erkam-Ağralı)
 * [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
-* [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
 * [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Aközcan)
 * [Ömer Kırbıyık](https://github.com/bounswe/bounswe2018group6/wiki/Ömer-Kırbıyık)
 * [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-Işık)
