@@ -35,7 +35,7 @@
 * [Meeting #18: 29.10.2018 - Before Milestone(Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2318:-28.10.2018---Before-Milestone(Skype))
 * [Meeting #19: 30.10.2018 - After Milestone(Skype)](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2319:-30.10.2018-After-Milestone(Skype))
 * [Meeting #20: 06.11.2018 - Backend Team](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2320:-06.11.2018---Backend-Team)
-
+* [Meeting #21: 09.11.2018 - Android Team](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2321:-09.11.2018---Android-Team)
 
 # Team Members
 * [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilmaç)
