@@ -10,6 +10,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group6/wiki/Sequence-Diagrams)
 * [Use Cases](https://github.com/bounswe/bounswe2018group6/wiki/Use-Cases)
 * [Test Cases](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/test_cases.pdf)
+* [Android Software Design](https://github.com/bounswe/bounswe2018group6/wiki/Android-Software-Design)
 * [Twitter API Application](https://github.com/bounswe/bounswe2018group6/wiki/Twitter-API-Application)
 * [First Term Milestone Report](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/CMPE%20352%20Group%206%20Milestone%20Report.pdf)
 * [Milestone#1 Report](https://github.com/bounswe/bounswe2018group6/raw/master/wiki_assets/Milestone1%20Report.pdf)
