@@ -67,11 +67,10 @@
 * #### **1.1.1.4** Contribution
   * **1.1.1.4.1** Users shall be able to create events.
   * **1.1.1.4.2** Users shall be able to follow events.
-  * **1.1.1.4.3** Users shall be able to share events.
-  * **1.1.1.4.4** Users shall be able to add photos to the events they created.
-  * **1.1.1.4.5** Users shall be able to edit performing artist, location, date, price information of the events they created.
-  * **1.1.1.4.6** Users shall be able to comment on events and other users' profile.
-  * **1.1.1.4.7** Users shall be able to mark their attendance status to the events by choosing attend, will attend, maybe, won't attend, or block options.
+  * **1.1.1.4.3** Users shall be able to add photos to the events they created.
+  * **1.1.1.4.4** Users shall be able to edit performing artist, location, date, price information of the events they created.
+  * **1.1.1.4.5** Users shall be able to comment on events.
+  * **1.1.1.4.6** Users shall be able to mark their attendance status to the events by choosing attend, will attend, maybe, won't attend, or block options.
 
 * #### **1.1.1.5** Messaging
   * **1.1.1.5.1** Users shall be able to send private messages to other users unless at least one of the messaging parties is blocked by the other.
