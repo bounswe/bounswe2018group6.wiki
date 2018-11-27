@@ -61,8 +61,6 @@
 * #### **1.1.1.3** Profile
   * **1.1.1.3.1** Users shall have a profile which includes but is not limited to their information bio, interests.
   * **1.1.1.3.2** Users shall be able to edit their profiles.
-  * #### **1.1.1.3.3** Profile Visibility
-    * **1.1.1.3.3.1** Users should be able to configure their profile visibility options.
 
 * #### **1.1.1.4** Contribution
   * **1.1.1.4.1** Users shall be able to create events.
