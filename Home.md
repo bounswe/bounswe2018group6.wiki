@@ -39,6 +39,9 @@ Cultidate REST API can be accessed from [http://cultidate.herokuapp.com/](http:/
 * [Meeting #24: 27.11.2018 - Backend Team](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2324:-27.11.2018---Backend-Team)
 * [Meeting #25: 01.12.2018 - Frontend Team](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%2325:-01.12.2018---Frontend-Team)
 
+# Milestone Reports
+* [Milestone#1 Report](https://github.com/bounswe/bounswe2018group6/raw/master/wiki_assets/Milestone1%20Report.pdf)
+
 # Team Members
 ![team](/bounswe/bounswe2018group6/blob/master/wiki_assets/g6.jpeg?raw=true)
 
