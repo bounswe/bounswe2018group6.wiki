@@ -14,6 +14,7 @@
 * [Twitter API Application](https://github.com/bounswe/bounswe2018group6/wiki/Twitter-API-Application)
 * [First Term Milestone Report](https://github.com/bounswe/bounswe2018group6/blob/master/wiki_assets/CMPE%20352%20Group%206%20Milestone%20Report.pdf)
 * [Milestone#1 Report](https://github.com/bounswe/bounswe2018group6/raw/master/wiki_assets/Milestone1%20Report.pdf)
+* [Milestone#2 Report](https://github.com/bounswe/bounswe2018group6/raw/master/wiki_assets/Milestone2%20Report.pdf)
 
 # Meeting Notes
 * [Meeting #1: 8.02.2018](https://github.com/bounswe/bounswe2018group6/wiki/Meeting-%231:-08-02-2018)
