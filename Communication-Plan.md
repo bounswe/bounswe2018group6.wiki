@@ -15,10 +15,9 @@
   4. [Fatih Maytalman](https://github.com/bounswe/bounswe2018group6/wiki/Fatih-Maytalman)
   5. [Mert Aközcan](https://github.com/bounswe/bounswe2018group6/wiki/Mert-Ak%C3%B6zcan)
   6. [Zeynep Işık](https://github.com/bounswe/bounswe2018group6/wiki/Zeynep-I%C5%9F%C4%B1k)
-  7. [Hilal Mente](https://github.com/bounswe/bounswe2018group6/wiki/Hilal-Mente)
-  8. [Ali Özden](https://github.com/bounswe/bounswe2018group6/wiki/Ali-%C3%96zden)
-  9. [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilma%C3%A7)
-
+  7. [Abdurrahman Dilmaç](https://github.com/bounswe/bounswe2018group6/wiki/Abdurrahman-Dilma%C3%A7)
+  8. Anıl Seyrek
+  9. Mustafa Alparslan
 ## Customers
   1. [Suzan Üsküdarlı](https://cmpe.boun.edu.tr/~uskudarli/)
   2. [Meriç Turan](https://www.cmpe.boun.edu.tr/tr/people/meri%C3%A7.turan)
