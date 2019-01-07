@@ -6,6 +6,7 @@ We will be sharing the birth of our project stage by stage on this Wiki.
 
 # Cultidate URLs
 Website is available at [http://cultidate.ml/](http://cultidate.ml/)
+
 Cultidate REST API can be accessed from [http://cultidate.herokuapp.com/](http://cultidate.herokuapp.com/).
 
 # Milestone Reports
